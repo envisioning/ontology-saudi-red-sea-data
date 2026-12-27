@@ -735,6 +735,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Not yet independently proven: RSG unveiled its science-based SIIG accounting model, transplanted 5,000+ red mangroves, and launched ReWildingVoltaics, but October 2026 scrutiny shows external credibility now hinges on audited baseline-to-2040 net-impact disclosures.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20260226-siig-conservation-model",
+        "sig-20261016-prove-30pct-net-gain",
+        "sig-20260225-mangrove-restoration-5000",
+        "sig-20261005-rewilding-voltaics-gazelles"
+      ],
+      "flip_conditions": [
+        "An independent third-party ecological audit validates positive net SIIG biodiversity scores across active Shura and AMAALA resort zones",
+        "Construction, dredging, or marine-traffic impacts trigger a documented net decline in baseline reef or seagrass indicators"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -747,6 +760,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Untested at full Phase One load: 13 resorts (2,270+ keys) opened in 2026 including FAENA and Fairmont on Shura and the 390-room Ritz-Carlton at AMAALA, meaning summer 2027 will be the first full-scale stress test of off-grid solar, BESS, cooling, and desalination.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261217-thirteen-resorts-2026",
+        "sig-20261219-faena-renewable",
+        "sig-20261223-fairmont-shura-ninth",
+        "sig-20261122-ritz-carlton-amaala-opens"
+      ],
+      "flip_conditions": [
+        "Shura and AMAALA complete summer 2027 peak occupancy (>70%) with zero diesel backup dispatch or cooling/water curtailment",
+        "Peak summer cooling and desalination demand forces emergency diesel generation or grid-tie fallback at Shura or Triple Bay"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -759,6 +785,19 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "PIF's scorecard pivots from capex delivery to operating margin and ADR yield: hitting 82% Eid occupancy, SAR 2B in residential sales, and Three Michelin Keys at Desert Rock validates pricing power, while AMAALA adds a second luxury engine without breaching The Red Sea's 1M cap.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20260210-phase-one-27-hotels-shift",
+        "sig-20260430-eid-82pct-occupancy",
+        "sig-20260728-residential-sales-2b",
+        "sig-20260922-desert-rock-michelin-keys"
+      ],
+      "flip_conditions": [
+        "Full-year 2027 blended occupancy across the 25–27 Phase One resorts falls below 45%, triggering PIF operating-subsidy pressure",
+        "RSG raises or relaxes the 1 million annual visitor ceiling to hit revenue targets"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -771,6 +810,18 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Unifying AMAALA and Shura marinas under one RSG operator enables strict reef-safe navigation and mooring rules, backed by Shura's 3D Digital Twin telemetry—but scaling winter superyacht transits raises anchor-damage, wastewater, and acoustic-disturbance risks if enforcement slips.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20260927-yacht-network-launch",
+        "sig-20260902-stc-digital-twin-leap",
+        "sig-20261016-prove-30pct-net-gain"
+      ],
+      "flip_conditions": [
+        "RSG publishes zero-incident marine-telemetry audits after the first full winter superyacht season across AMAALA and Shura",
+        "A documented reef-grounding, mooring-damage, or discharge incident occurs along the AMAALA–Shura yacht corridor"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -783,10 +834,371 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Together they decouple airlift growth from local ecological footprint: Al Wajh (EJH) absorbs regional/domestic traffic, RSI adds scheduled Abu Dhabi flights with 35% SAF to tackle Scope 3 aviation, and stc's 10 km² 3D Digital Twin synchronizes land, utility, and marine telemetry.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20250228-saf-at-rsi-airport",
+        "sig-20260608-al-wajh-airport-reopens",
+        "sig-20260902-stc-digital-twin-leap",
+        "sig-20260910-etihad-abu-dhabi-rsi"
+      ],
+      "flip_conditions": [
+        "SAF supply constraints or airline pushback force RSI to reduce or suspend its 35% SAF blending availability",
+        "International scheduled airlift into RSI expands to >10 direct hubs while maintaining audited Scope 3 intensity reductions per guest-night"
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
+    {
+      "metric": "keys_added_2026",
+      "label": "Hotel keys added in 2026",
+      "group": "2026 opening wave and demand",
+      "value": 2270,
+      "status": "actual",
+      "unit": "keys",
+      "node_id": "off-red-sea-resorts",
+      "as_of": "2026-12-17",
+      "source": "https://www.hospitalitymea.com/analysis/thirteen-resorts-in-a-year-red-sea-globals-2026-opening-wave-in-numbers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "q1_eid_occupancy_pct",
+      "label": "Peak Q1 Eid resort occupancy",
+      "group": "2026 opening wave and demand",
+      "value": 82,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "off-red-sea-resorts",
+      "as_of": "2026-04-30",
+      "source": "https://saudigazette.com.sa/article/660983/saudi-arabia/red-sea-resorts-reach-82-occupancy-amid-strong-domestic-demand",
+      "visibility": "public"
+    },
+    {
+      "metric": "residential_sales_sar_b",
+      "label": "Cumulative residential portfolio sales",
+      "group": "2026 opening wave and demand",
+      "value": 2,
+      "status": "actual",
+      "unit": "billion SAR",
+      "node_id": "cust-ultra-luxury",
+      "as_of": "2026-07-28",
+      "source": "https://www.argaam.com/en/article/articledetail/id/1923853",
+      "visibility": "public"
+    },
+    {
+      "metric": "resorts_opened_2026",
+      "label": "Resorts opened in 2026",
+      "group": "2026 opening wave and demand",
+      "value": 13,
+      "status": "actual",
+      "unit": "resorts",
+      "node_id": "pro-destination-ops",
+      "as_of": "2026-12-17",
+      "source": "https://www.hospitalitymea.com/analysis/thirteen-resorts-in-a-year-red-sea-globals-2026-opening-wave-in-numbers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "shura_island_resorts",
+      "label": "Operational resorts on Shura Island",
+      "group": "2026 opening wave and demand",
+      "value": 9,
+      "status": "actual",
+      "unit": "resorts",
+      "node_id": "res-shura-island",
+      "as_of": "2026-12-23",
+      "source": "https://www.arabnews.com/saudi-arabia/fairmont-opens-ninth-resort-on-saudi-arabias-shura-island-3017521",
+      "visibility": "public"
+    },
+    {
+      "metric": "nursery_area_m2",
+      "label": "Botanica landscape nursery footprint",
+      "group": "Botanica landscape nursery cultivation",
+      "value": 1000000,
+      "status": "actual",
+      "unit": "m²",
+      "node_id": "pro-net-conservation",
+      "as_of": "2020-12-31",
+      "source": "https://www.redseaglobal.com/en/subsidiaries/botanica/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nursery_area_m2",
+      "label": "Botanica landscape nursery footprint",
+      "group": "Botanica landscape nursery cultivation",
+      "value": 1800000,
+      "status": "actual",
+      "unit": "m²",
+      "node_id": "pro-net-conservation",
+      "as_of": "2025-12-31",
+      "source": "https://www.redseaglobal.com/en/subsidiaries/botanica/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nursery_plants_cultivated",
+      "label": "Landscape nursery plants cultivated",
+      "group": "Botanica landscape nursery cultivation",
+      "value": 5000000,
+      "status": "actual",
+      "unit": "plants",
+      "node_id": "pro-net-conservation",
+      "as_of": "2023-12-31",
+      "source": "https://www.arabnews.com/saudi-arabia/red-sea-global-nursery-brings-life-to-the-desert-with-5m-plants-cultivated-in-just-3-years-2417561",
+      "visibility": "public"
+    },
+    {
+      "metric": "nursery_plants_cultivated",
+      "label": "Landscape nursery plants cultivated",
+      "group": "Botanica landscape nursery cultivation",
+      "value": 7000000,
+      "status": "actual",
+      "unit": "plants",
+      "node_id": "pro-net-conservation",
+      "as_of": "2025-12-31",
+      "source": "https://www.redseaglobal.com/en/subsidiaries/botanica/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nursery_plants_cultivated",
+      "label": "Landscape nursery target (2030)",
+      "group": "Botanica landscape nursery cultivation",
+      "value": 30000000,
+      "status": "actual",
+      "unit": "plants",
+      "node_id": "pro-net-conservation",
+      "as_of": "2030-12-31",
+      "source": "https://www.redseaglobal.com/en/subsidiaries/botanica/",
+      "visibility": "public"
+    },
+    {
+      "metric": "amaala_ritz_carlton_keys",
+      "label": "Largest AMAALA resort capacity (Ritz-Carlton)",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 390,
+      "status": "actual",
+      "unit": "rooms",
+      "node_id": "res-amaala-triple-bay",
+      "as_of": "2026-11-22",
+      "source": "https://larevuedeshotels.com/en/ritz-carlton-amaala-opens-red-sea-saudi-arabia",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_visitor_cap",
+      "label": "Hard annual visitor cap (The Red Sea)",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 1000000,
+      "status": "actual",
+      "unit": "visitors/year",
+      "node_id": "ctx-visitor-cap",
+      "as_of": "2030-12-31",
+      "source": "https://www.argaam.com/en/article/articledetail/id/1699709",
+      "visibility": "public"
+    },
+    {
+      "metric": "conservation_islands_share_pct",
+      "label": "Archipelago islands designated strict conservation",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 75,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "res-al-wajh-lagoon",
+      "as_of": "2021-12-31",
+      "source": "https://www.redseaglobal.com/en/responsible-development/reports/report-2021/",
+      "visibility": "public"
+    },
+    {
+      "metric": "corals_relocated",
+      "label": "Corals relocated to protected zones",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 98000,
+      "status": "actual",
+      "unit": "corals",
+      "node_id": "cap-marine-conservation",
+      "as_of": "2023-12-31",
+      "source": "https://www.redseaglobal.com/en/responsible-development/reports/report-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "mangrove_seedlings_cumulative",
+      "label": "Cumulative mangrove seedlings planted",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 600000,
+      "status": "actual",
+      "unit": "seedlings",
+      "node_id": "res-mangroves",
+      "as_of": "2023-12-31",
+      "source": "https://www.redseaglobal.com/en/responsible-development/reports/report-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "mangrove_seedlings_cumulative",
+      "label": "Cumulative mangrove seedlings planted",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 2700000,
+      "status": "actual",
+      "unit": "seedlings",
+      "node_id": "res-mangroves",
+      "as_of": "2024-12-31",
+      "source": "https://issuu.com/theredsea/docs/rsg-sustainability-report-2025",
+      "visibility": "public"
+    },
+    {
+      "metric": "mangrove_seedlings_cumulative",
+      "label": "Cumulative mangrove seedlings planted",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 3500000,
+      "status": "actual",
+      "unit": "seedlings",
+      "node_id": "res-mangroves",
+      "as_of": "2025-12-31",
+      "source": "https://issuu.com/theredsea/docs/rsg-sustainability-report-2025",
+      "visibility": "public"
+    },
+    {
+      "metric": "mangrove_seedlings_cumulative",
+      "label": "Mangrove planting target (2030)",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 50000000,
+      "status": "actual",
+      "unit": "seedlings",
+      "node_id": "res-mangroves",
+      "as_of": "2030-12-31",
+      "source": "https://www.redseaglobal.com/en/portfolio/projects/mangrove-nursery/",
+      "visibility": "public"
+    },
+    {
+      "metric": "net_conservation_target_2040",
+      "label": "Net conservation benefit target (2040)",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 30,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "pro-net-conservation",
+      "as_of": "2026-10-16",
+      "source": "https://www.arabnews.com/green-blue/how-red-sea-global-plans-to-prove-a-30-net-conservation-gain-by-2040-3006287",
+      "visibility": "public"
+    },
+    {
+      "metric": "phase1_annual_visitors_target",
+      "label": "Phase 1 annual visitor target",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 450000,
+      "status": "actual",
+      "unit": "visitors/year",
+      "node_id": "ctx-visitor-cap",
+      "as_of": "2026-12-26",
+      "source": "https://www.argaam.com/en/article/articledetail/id/1676431",
+      "visibility": "public"
+    },
+    {
+      "metric": "red_mangroves_transplanted",
+      "label": "Red mangrove seedlings transplanted",
+      "group": "Conservation and carrying-capacity limits",
+      "value": 5000,
+      "status": "actual",
+      "unit": "seedlings",
+      "node_id": "res-mangroves",
+      "as_of": "2026-02-25",
+      "source": "https://blooloop.com/red-sea-global-mangrove-restoration/",
+      "visibility": "public"
+    },
+    {
+      "metric": "amaala_solar_mw",
+      "label": "AMAALA solar park capacity",
+      "group": "Off-grid renewable energy and storage",
+      "value": 250,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "res-solar-bess",
+      "as_of": "2026-10-05",
+      "source": "https://saudigazette.com.sa/article/665140/saudi-arabia/saudi-solar-park-becomes-breeding-ground-for-threatened-sand-gazelles",
+      "visibility": "public"
+    },
+    {
+      "metric": "annual_solar_generation_mwh",
+      "label": "Annual clean solar energy generated",
+      "group": "Off-grid renewable energy and storage",
+      "value": 78287,
+      "status": "actual",
+      "unit": "MWh",
+      "node_id": "res-solar-bess",
+      "as_of": "2025-12-31",
+      "source": "https://www.redseaglobal.com/en/responsible-development/reports/report-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "digital_twin_coverage_km2",
+      "label": "Live 3D digital twin coverage",
+      "group": "Off-grid renewable energy and storage",
+      "value": 10,
+      "status": "actual",
+      "unit": "km²",
+      "node_id": "cap-digital-twin",
+      "as_of": "2026-09-02",
+      "source": "https://saudigazette.com.sa/article/664684",
+      "visibility": "public"
+    },
+    {
+      "metric": "red_sea_bess_mwh",
+      "label": "Off-grid battery storage capacity",
+      "group": "Off-grid renewable energy and storage",
+      "value": 1200,
+      "status": "actual",
+      "unit": "MWh",
+      "node_id": "res-solar-bess",
+      "as_of": "2025-12-31",
+      "source": "https://www.arabnews.com/green-blue/how-red-sea-global-plans-to-prove-a-30-net-conservation-gain-by-2040-3006287",
+      "visibility": "public"
+    },
+    {
+      "metric": "renewable_power_share_pct",
+      "label": "Resort renewable energy share",
+      "group": "Off-grid renewable energy and storage",
+      "value": 100,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "res-solar-bess",
+      "as_of": "2026-12-19",
+      "source": "https://www.hospitalitymea.com/analysis/thirteen-resorts-in-a-year-red-sea-globals-2026-opening-wave-in-numbers/",
+      "visibility": "public"
+    },
+    {
+      "metric": "saf_blend_pct",
+      "label": "SAF blend at Red Sea International Airport",
+      "group": "Off-grid renewable energy and storage",
+      "value": 35,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "chn-rsi-airport",
+      "as_of": "2025-02-28",
+      "source": "https://saudigazette.com.sa/article/649739/SAUDI-ARABIA/Red-Sea-Global-introduces-sustainable-aviation-fuel-to-Saudi-Arabia",
+      "visibility": "public"
+    },
+    {
+      "metric": "solar_panels_installed",
+      "label": "Photovoltaic solar panels installed",
+      "group": "Off-grid renewable energy and storage",
+      "value": 760500,
+      "status": "actual",
+      "unit": "panels",
+      "node_id": "res-solar-bess",
+      "as_of": "2023-12-31",
+      "source": "https://www.redseaglobal.com/en/responsible-development/reports/report-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "solar_panels_installed",
+      "label": "Photovoltaic solar panels installed",
+      "group": "Off-grid renewable energy and storage",
+      "value": 1100000,
+      "status": "actual",
+      "unit": "panels",
+      "node_id": "res-solar-bess",
+      "as_of": "2025-12-31",
+      "source": "https://www.redseaglobal.com/en/responsible-development/",
+      "visibility": "public"
+    },
     {
       "metric": "operational_resorts",
       "label": "Operational resorts",
@@ -845,186 +1257,6 @@
       "node_id": "off-red-sea-resorts",
       "as_of": "2030-12-31",
       "source": "https://saudigazette.com.sa/article/658826/saudi-arabia/red-sea-global-executive-greg-djerejian-says-phase-one-of-the-red-sea-and-amaala-destinations-will-open-by-year-end-marking-the-companys-shift-from-developer-to-operator-with-27-hotels-launching",
-      "visibility": "public"
-    },
-    {
-      "metric": "resorts_opened_2026",
-      "label": "Resorts opened in 2026",
-      "group": "2026 opening wave and demand",
-      "value": 13,
-      "status": "actual",
-      "unit": "resorts",
-      "node_id": "pro-destination-ops",
-      "as_of": "2026-12-17",
-      "source": "https://www.hospitalitymea.com/analysis/thirteen-resorts-in-a-year-red-sea-globals-2026-opening-wave-in-numbers/",
-      "visibility": "public"
-    },
-    {
-      "metric": "keys_added_2026",
-      "label": "Hotel keys added in 2026",
-      "group": "2026 opening wave and demand",
-      "value": 2270,
-      "status": "actual",
-      "unit": "keys",
-      "node_id": "off-red-sea-resorts",
-      "as_of": "2026-12-17",
-      "source": "https://www.hospitalitymea.com/analysis/thirteen-resorts-in-a-year-red-sea-globals-2026-opening-wave-in-numbers/",
-      "visibility": "public"
-    },
-    {
-      "metric": "shura_island_resorts",
-      "label": "Operational resorts on Shura Island",
-      "group": "2026 opening wave and demand",
-      "value": 9,
-      "status": "actual",
-      "unit": "resorts",
-      "node_id": "res-shura-island",
-      "as_of": "2026-12-23",
-      "source": "https://www.arabnews.com/saudi-arabia/fairmont-opens-ninth-resort-on-saudi-arabias-shura-island-3017521",
-      "visibility": "public"
-    },
-    {
-      "metric": "q1_eid_occupancy_pct",
-      "label": "Peak Q1 Eid resort occupancy",
-      "group": "2026 opening wave and demand",
-      "value": 82,
-      "status": "actual",
-      "unit": "percent",
-      "node_id": "off-red-sea-resorts",
-      "as_of": "2026-04-30",
-      "source": "https://saudigazette.com.sa/article/660983/saudi-arabia/red-sea-resorts-reach-82-occupancy-amid-strong-domestic-demand",
-      "visibility": "public"
-    },
-    {
-      "metric": "residential_sales_sar_b",
-      "label": "Cumulative residential portfolio sales",
-      "group": "2026 opening wave and demand",
-      "value": 2,
-      "status": "actual",
-      "unit": "billion SAR",
-      "node_id": "cust-ultra-luxury",
-      "as_of": "2026-07-28",
-      "source": "https://www.argaam.com/en/article/articledetail/id/1923853",
-      "visibility": "public"
-    },
-    {
-      "metric": "red_sea_bess_mwh",
-      "label": "Off-grid battery storage capacity",
-      "group": "Off-grid renewable energy and storage",
-      "value": 1200,
-      "status": "actual",
-      "unit": "MWh",
-      "node_id": "res-solar-bess",
-      "as_of": "2025-12-31",
-      "source": "https://www.arabnews.com/green-blue/how-red-sea-global-plans-to-prove-a-30-net-conservation-gain-by-2040-3006287",
-      "visibility": "public"
-    },
-    {
-      "metric": "amaala_solar_mw",
-      "label": "AMAALA solar park capacity",
-      "group": "Off-grid renewable energy and storage",
-      "value": 250,
-      "status": "actual",
-      "unit": "MW",
-      "node_id": "res-solar-bess",
-      "as_of": "2026-10-05",
-      "source": "https://saudigazette.com.sa/article/665140/saudi-arabia/saudi-solar-park-becomes-breeding-ground-for-threatened-sand-gazelles",
-      "visibility": "public"
-    },
-    {
-      "metric": "saf_blend_pct",
-      "label": "SAF blend at Red Sea International Airport",
-      "group": "Off-grid renewable energy and storage",
-      "value": 35,
-      "status": "actual",
-      "unit": "percent",
-      "node_id": "chn-rsi-airport",
-      "as_of": "2025-02-28",
-      "source": "https://saudigazette.com.sa/article/649739/SAUDI-ARABIA/Red-Sea-Global-introduces-sustainable-aviation-fuel-to-Saudi-Arabia",
-      "visibility": "public"
-    },
-    {
-      "metric": "renewable_power_share_pct",
-      "label": "Resort renewable energy share",
-      "group": "Off-grid renewable energy and storage",
-      "value": 100,
-      "status": "actual",
-      "unit": "percent",
-      "node_id": "res-solar-bess",
-      "as_of": "2026-12-19",
-      "source": "https://www.hospitalitymea.com/analysis/thirteen-resorts-in-a-year-red-sea-globals-2026-opening-wave-in-numbers/",
-      "visibility": "public"
-    },
-    {
-      "metric": "digital_twin_coverage_km2",
-      "label": "Live 3D digital twin coverage",
-      "group": "Off-grid renewable energy and storage",
-      "value": 10,
-      "status": "actual",
-      "unit": "km²",
-      "node_id": "cap-digital-twin",
-      "as_of": "2026-09-02",
-      "source": "https://saudigazette.com.sa/article/664684",
-      "visibility": "public"
-    },
-    {
-      "metric": "red_mangroves_transplanted",
-      "label": "Red mangrove seedlings transplanted",
-      "group": "Conservation and carrying-capacity limits",
-      "value": 5000,
-      "status": "actual",
-      "unit": "seedlings",
-      "node_id": "res-mangroves",
-      "as_of": "2026-02-25",
-      "source": "https://blooloop.com/red-sea-global-mangrove-restoration/",
-      "visibility": "public"
-    },
-    {
-      "metric": "net_conservation_target_2040",
-      "label": "Net conservation benefit target (2040)",
-      "group": "Conservation and carrying-capacity limits",
-      "value": 30,
-      "status": "actual",
-      "unit": "percent",
-      "node_id": "pro-net-conservation",
-      "as_of": "2026-10-16",
-      "source": "https://www.arabnews.com/green-blue/how-red-sea-global-plans-to-prove-a-30-net-conservation-gain-by-2040-3006287",
-      "visibility": "public"
-    },
-    {
-      "metric": "phase1_annual_visitors_target",
-      "label": "Phase 1 annual visitor target",
-      "group": "Conservation and carrying-capacity limits",
-      "value": 450000,
-      "status": "actual",
-      "unit": "visitors/year",
-      "node_id": "ctx-visitor-cap",
-      "as_of": "2026-12-26",
-      "source": "https://www.argaam.com/en/article/articledetail/id/1676431",
-      "visibility": "public"
-    },
-    {
-      "metric": "annual_visitor_cap",
-      "label": "Hard annual visitor cap (The Red Sea)",
-      "group": "Conservation and carrying-capacity limits",
-      "value": 1000000,
-      "status": "actual",
-      "unit": "visitors/year",
-      "node_id": "ctx-visitor-cap",
-      "as_of": "2030-12-31",
-      "source": "https://www.argaam.com/en/article/articledetail/id/1699709",
-      "visibility": "public"
-    },
-    {
-      "metric": "amaala_ritz_carlton_keys",
-      "label": "Largest AMAALA resort capacity (Ritz-Carlton)",
-      "group": "Conservation and carrying-capacity limits",
-      "value": 390,
-      "status": "actual",
-      "unit": "rooms",
-      "node_id": "res-amaala-triple-bay",
-      "as_of": "2026-11-22",
-      "source": "https://larevuedeshotels.com/en/ritz-carlton-amaala-opens-red-sea-saudi-arabia",
       "visibility": "public"
     }
   ],
@@ -2868,7 +3100,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:31:38.978Z",
+  "built_at": "2026-12-26T13:19:27.100Z",
   "implications": [
     {
       "id": "imp-001",
@@ -2881,6 +3113,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Bringing 150 more luxury keys online on 100% renewable energy validates off-grid solar+BESS scaling at Shura Island.",
+      "belief_delta": "Previously assumed ultra-luxury island openings might require transitional fossil backup; bringing FAENA's 150 keys online on 100% renewables validates off-grid solar+BESS scaling on Shura.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2896,6 +3129,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A 13-resort opening wave in a single year marks the operational tipping point where occupancy, staffing, and utility dispatch are tested at scale.",
+      "belief_delta": "Previously assumed Red Sea Global's primary risk was construction slippage; opening 13 resorts (2,270+ keys) in one year shifts the core challenge to operational occupancy, staffing, and utility dispatch.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2911,6 +3145,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Independent scrutiny raises the bar for auditable baseline-to-2040 ecological accounting rather than headline conservation pledges.",
+      "belief_delta": "Previously assumed RSG's conservation pledges faced limited external pushback; intensifying scrutiny raises the bar from headline targets to audited net-impact accounting.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2926,6 +3161,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Dual-use ReWildingVoltaics turns utility-scale solar land into measurable terrestrial biodiversity gain alongside clean power generation.",
+      "belief_delta": "Previously assumed utility-scale solar arrays represented a net terrestrial habitat trade-off; introducing 38 Sand gazelles into AMAALA's 250 MW park turns energy land into active rewilding.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2941,6 +3177,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Unifying AMAALA and Shura marinas under one operator lets RSG enforce reef-safe navigation rules while capturing winter Mediterranean superyacht demand.",
+      "belief_delta": "Previously assumed superyacht tourism would fragment marine compliance across independent marinas; unifying AMAALA and Shura under one Yacht Network lets RSG enforce reef-safe rules.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2956,6 +3193,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Real-time land, sea, and marine habitat telemetry gives operators a single control plane for visitor flow, utility load, and reef health.",
+      "belief_delta": "Previously assumed land, utility, and marine habitat monitoring operated in separate silos; stc's live 10 km² 3D Digital Twin merges them into a single operational control plane.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2971,6 +3209,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Opening AMAALA creates a second high-yield wellness demand engine 200 km north of The Red Sea without breaching The Red Sea's 1M/year cap.",
+      "belief_delta": "Previously assumed commercial growth would soon test The Red Sea's 1M/year cap; opening AMAALA 200 km north creates a second high-yield wellness engine outside that ceiling.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -2986,6 +3225,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Reopening EJH adds regional airlift resilience alongside RSI while directly connecting Tabuk and Al Wajh communities to domestic hubs.",
+      "belief_delta": "Previously assumed remote luxury airlift depended solely on Red Sea International Airport; reopening modernized Al Wajh Airport adds regional redundancy and local community connectivity.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3046,6 +3286,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Reaching nine operational resorts on Shura Island confirms Phase 1 hospitality delivery while increasing multi-operator coordination complexity.",
+      "belief_delta": "Previously assumed Shura Island's multi-brand resort cluster would phase in slowly; reaching nine live resorts confirms Phase One delivery while multiplying multi-operator coordination complexity.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3061,6 +3302,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Each new luxury property on Shura Island raises cooling and desalinated water demand on the off-grid solar+BESS microgrid.",
+      "belief_delta": "Previously assumed Shura's microgrid headroom was comfortably oversized for early openings; each new flagship resort now meaningfully narrows peak summer cooling and desalination margins.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3076,6 +3318,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 390-room flagship resort on Triple Bay marina materially lifts baseline potable water and district cooling loads at AMAALA.",
+      "belief_delta": "Previously assumed AMAALA's utility loads would ramp gradually via boutique properties; opening the 390-room Ritz-Carlton immediately steps up baseline potable water and district cooling demand.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3091,6 +3334,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Ultra-luxury branded villas and butler-service suites raise average spend per guest within the 1 million annual visitor cap.",
+      "belief_delta": "Previously assumed hitting PIF revenue targets required pushing closer to the 1M visitor ceiling; ultra-luxury branded villas like Raffles Shura lift revenue per guest well inside the cap.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3313,7 +3557,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:saudi-red-sea",
-    "checked_at": "2026-12-25T23:31:38.933Z",
+    "checked_at": "2026-12-26T13:19:27.008Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -3384,32 +3628,26 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "red_sea_bess_mwh",
-        "message": "Measure 'Off-grid battery storage capacity' (red_sea_bess_mwh) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "nursery_area_m2",
+        "message": "Measure 'Botanica landscape nursery footprint' (nursery_area_m2) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "amaala_solar_mw",
-        "message": "Measure 'AMAALA solar park capacity' (amaala_solar_mw) is stale (> 14 days since 2026-10-05)."
+        "entity_id": "amaala_ritz_carlton_keys",
+        "message": "Measure 'Largest AMAALA resort capacity (Ritz-Carlton)' (amaala_ritz_carlton_keys) is stale (> 14 days since 2026-11-22)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "saf_blend_pct",
-        "message": "Measure 'SAF blend at Red Sea International Airport' (saf_blend_pct) is stale (> 14 days since 2025-02-28)."
+        "entity_id": "conservation_islands_share_pct",
+        "message": "Measure 'Archipelago islands designated strict conservation' (conservation_islands_share_pct) is stale (> 14 days since 2021-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "digital_twin_coverage_km2",
-        "message": "Measure 'Live 3D digital twin coverage' (digital_twin_coverage_km2) is stale (> 14 days since 2026-09-02)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "red_mangroves_transplanted",
-        "message": "Measure 'Red mangrove seedlings transplanted' (red_mangroves_transplanted) is stale (> 14 days since 2026-02-25)."
+        "entity_id": "corals_relocated",
+        "message": "Measure 'Corals relocated to protected zones' (corals_relocated) is stale (> 14 days since 2023-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -3420,8 +3658,44 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "amaala_ritz_carlton_keys",
-        "message": "Measure 'Largest AMAALA resort capacity (Ritz-Carlton)' (amaala_ritz_carlton_keys) is stale (> 14 days since 2026-11-22)."
+        "entity_id": "red_mangroves_transplanted",
+        "message": "Measure 'Red mangrove seedlings transplanted' (red_mangroves_transplanted) is stale (> 14 days since 2026-02-25)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "amaala_solar_mw",
+        "message": "Measure 'AMAALA solar park capacity' (amaala_solar_mw) is stale (> 14 days since 2026-10-05)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "annual_solar_generation_mwh",
+        "message": "Measure 'Annual clean solar energy generated' (annual_solar_generation_mwh) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "digital_twin_coverage_km2",
+        "message": "Measure 'Live 3D digital twin coverage' (digital_twin_coverage_km2) is stale (> 14 days since 2026-09-02)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "red_sea_bess_mwh",
+        "message": "Measure 'Off-grid battery storage capacity' (red_sea_bess_mwh) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "saf_blend_pct",
+        "message": "Measure 'SAF blend at Red Sea International Airport' (saf_blend_pct) is stale (> 14 days since 2025-02-28)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "solar_panels_installed",
+        "message": "Measure 'Photovoltaic solar panels installed' (solar_panels_installed) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3989,6 +4263,18 @@
             "title": "The Future Is Now"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
+        }
       ]
     },
     "tech:solid-state-transformers-ce89129a-9c6c-4606-990a-8efdf2402463": {
@@ -4141,6 +4427,68 @@
             "title": "Pumped-storage hydroelectricity"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
+        }
       ]
     },
     "tech:long-duration-energy-storage-b0e96182-a84e-444c-9487-a4b5b8c0182a": {
@@ -4196,6 +4544,68 @@
             "title": "Pumped-storage hydroelectricity"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
+        }
       ]
     },
     "tech:ai-biodiversity-monitoring-1b7685fa-8a46-4998-866a-9a869c31f87a": {
@@ -4239,6 +4649,61 @@
           "source": {
             "url": "https://news.mongabay.com/2018/06/this-tiny-camera-aims-to-catch-poachers-before-they-kill/",
             "title": "This tiny camera aims to catch poachers before they kill"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-grid-orchestration-281fa271-42d5-4c7c-a390-67c14cbe94ef": {
+      "level": 5,
+      "explainer": "autonomous-grid-orchestration",
+      "explainer_text": {
+        "headline": "AI forecasts grid congestion and steers storage, loads and generation before it arrives.",
+        "caption": "Commands go out every few seconds to help grids absorb more renewable power, though deployments are still mainly pilots."
+      },
+      "description": [
+        "Autonomous Grid Orchestration platforms leverage AI, including reinforcement learning and model-predictive control, to manage complex power grids in real-time. These systems ingest diverse data streams such as SCADA, weather forecasts, distributed energy resource (DER) telemetry, and market signals. They then issue precise commands every few seconds to dispatch energy storage, adjust flexible loads, and control conventional generation. The platforms proactively forecast and mitigate issues like congestion, voltage instability, and inertia shortfalls by directly setting parameters for inverters and aggregators, all while adhering to regulatory requirements.",
+        "These advanced controllers are crucial for integrating high penetrations of renewable energy and managing the increasing complexity of DERs. Distribution system operators use them to coordinate resources like rooftop solar, EV charging, and community batteries. Independent System Operators (ISOs) are piloting these systems for ancillary services and automated frequency response. Microgrids, including those at campuses, military bases, and islands, rely on this orchestration for seamless operation and reliable islanding during grid disturbances.",
+        "Current deployments are primarily in pilot phases or specific operational environments, with TRL 5-6 reflecting validation in relevant settings. Significant progress is needed in rigorous digital twin testing, cybersecurity certification, and obtaining regulatory approval for AI-driven dispatch commands to advance to higher TRLs. The development of standards like IEEE 2030.5 and IEC 61850 for autonomous operation, alongside evolving \"AI in the control room\" guidelines, are key enablers for wider adoption."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1980-05",
+          "event": "MIT paper proposes Homeostatic Utility Control: distributed, automatic, price- and frequency-responsive balancing of supply and demand; described as new and untested",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
+            "title": "Homeostatic Utility Control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2004-02",
+          "event": "Reinforcement learning formulated as a framework to design power system stability control agents; case studies on a four-machine model, online and offline modes",
+          "confidence": "medium",
+          "source": {
+            "url": "https://orbi.uliege.be/handle/2268/9358",
+            "title": "Power systems stability control: Reinforcement learning framework"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2005",
+          "event": "Labein (MICROGRIDS EU project) agent-based micro grid management system, which handles control actions and monitoring of generation, storage and loads, tested on laboratory facilities under different micro grid configurations",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1109/FPS.2005.204230",
+            "title": "Agent based micro grid management system (2005 International Conference on Future Power Systems)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2014",
+          "event": "MPC optimises operation of an experimental microgrid in Athens, Greece, and is reported feasible and effective",
+          "confidence": "low",
+          "source": {
+            "url": "https://econpapers.repec.org/RePEc:eee:appene:v:115:y:2014:i:c:p:37-46",
+            "title": "Use of model predictive control for experimental microgrid optimization"
           }
         }
       ]
@@ -4537,6 +5002,108 @@
             "title": "Guidance for Soil Moisture Sensor Selection: Market Analysis and Decision-Making Strategies"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2003,
+          "statement": "Low-power wireless sensor networks are spearheading what the future of computing is going to look like.",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2003-001"
+        },
+        {
+          "year": 2004,
+          "statement": "Mesh Networks — Sensor: trough, plateau in 5-10 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2004-025"
+        },
+        {
+          "year": 2005,
+          "statement": "Mesh Network-Sensors: phase not stated, plateau in 2-5 years",
+          "verdict": "hit",
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2005-028"
+        },
+        {
+          "year": 2006,
+          "statement": "Mesh Networks; Sensors: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2006-028"
+        },
+        {
+          "year": 2007,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2007-015"
+        },
+        {
+          "year": 2009,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2009-019"
+        },
+        {
+          "year": 2010,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-024"
+        },
+        {
+          "year": 2011,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2011-030"
+        },
+        {
+          "year": 2012,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-034"
+        },
+        {
+          "year": 2013,
+          "statement": "Mesh Networks: Sensor: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Mesh Networks — Sensor",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-032"
+        }
       ]
     },
     "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
@@ -4765,6 +5332,68 @@
             "url": "https://en.wikipedia.org/wiki/Pumped-storage_hydroelectricity",
             "title": "Pumped-storage hydroelectricity"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "Iron-based batteries may be up to the task",
+          "verdict": "miss",
+          "about": {
+            "title": "A long-lasting grid battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2022-003"
+        },
+        {
+          "year": 2023,
+          "statement": "As wind and solar technologies scale, geothermal could offset the fact that they don’t produce energy consistently.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-085"
+        },
+        {
+          "year": 2024,
+          "statement": "Geothermal energy storage techniques hold energy in the form of increased temperature and pressure which is “pumped” into the earth and released as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-275"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro storage, or “pumped storage,” involves pumping water into uphill reservoirs when energy is cheap (or when renewables are operating) and then allowing that water to flow downhill and generate energy as needed.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-280"
+        },
+        {
+          "year": 2025,
+          "statement": "Geothermal energy storage captures heat and pressure underground, storing energy for controlled release when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Using Geothermal for Energy Storage",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-312"
+        },
+        {
+          "year": 2025,
+          "statement": "Hydro storage, or pumped storage hydropower, stores energy by pumping water into uphill reservoirs when electricity is abundant and releasing it downhill to generate power when demand peaks.",
+          "verdict": null,
+          "about": {
+            "title": "Hydro as a Water Battery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-315"
         }
       ]
     },
@@ -5072,83 +5701,6 @@
       ]
     },
     "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {},
-    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
-      "level": 9,
-      "explainer": "large-scale-seawater-reverse-osmosis-desalination",
-      "explainer_text": {
-        "headline": "Pressure pushes seawater against a membrane that lets water through and holds salt back.",
-        "caption": "In Israel, desalination now supplies over 80% of domestic drinking water."
-      },
-      "description": [
-        "As of 2026, Israel operates six large Mediterranean Seawater Reverse Osmosis (SWRO) plants, with Sorek 2 commencing operations in March 2025. These facilities collectively possess a design capacity of approximately 797 million cubic meters per year, with Sorek 2 contributing 200 million cubic meters per year. Although Sorek 2 began at reduced capacity, it was still ramping up in early 2026. Desalination now accounts for over 80% of Israel's domestic drinking water supply, a testament to the technology's success in addressing national water scarcity.",
-        "Driven by the necessity to sustain a growing population with limited natural freshwater sources, Israel has become a leader in large-scale desalination. Facilities like Sorek are recognized globally for their efficiency and scale. The success in Israel has also led to the deployment of similar technologies internationally, with companies involved in building plants in other regions, such as the Carlsbad facility in California.",
-        "Further expansion is underway, with a new northern facility under construction as of 2026. The established operational capacity and the ongoing development underscore the maturity and critical importance of SWRO technology in ensuring water security for nations facing significant water stress."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1748",
-          "event": "Jean-Antoine Nollet first observed osmosis through a semi-permeable membrane, the principle behind reverse osmosis.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
-            "title": "Reverse osmosis (history section)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1960",
-          "event": "Loeb and Sourirajan at UCLA made the first practical cellulose acetate RO membrane and filed a patent in 1960.",
-          "confidence": "low",
-          "source": {
-            "url": "https://samueli.ucla.edu/clean-water/",
-            "title": "Clean Water for All"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1997-06",
-          "event": "Mekorot's Eilat SWRO plant (10,000 m3/d, feed 80% seawater and 20% brackish RO brine) was commissioned and operated, Israel's first seawater RO plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/10/1110734.htm",
-            "title": "Salt production by the evaporation of SWRO brine in Eilat: a success story (Desalination 205, 2007)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-11",
-          "event": "Ashkelon SWRO BOT agreement between Israel's water authority and the VID consortium (IDE, Veolia, Elran) took effect, with financial close in Jan 2003. This is Israel's first large-scale SWRO commercial contract.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://infrastructure.greenstreet.com/articles/29948/israels-ashkelon-desalination-dbfo-project",
-            "title": "Israel's Ashkelon desalination DBFO project"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2016-07",
-          "event": "Israel got 55% of its domestic water from desalination, from several large SWRO plants (Ashkelon, Palmachim, Hadera, Sorek) with different operators.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.scientificamerican.com/article/israel-proves-the-desalination-era-is-here/",
-            "title": "Israel proves the desalination era is here"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
-          "verdict": "miss",
-          "about": {
-            "title": "Megascale Desalination",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
-        }
-      ]
-    },
     "tech:hyperspectral-imaging-drones-1d49cc50-9d86-4f9e-bef5-769bf603743a": {
       "level": 7,
       "explainer": "hyperspectral-imaging-drones",
@@ -5211,6 +5763,83 @@
             "url": "https://mdpi.com/2072-4292/10/9/1366",
             "title": "Integration of Terrestrial and Drone-Borne Hyperspectral and Photogrammetric Sensing Methods for Exploration Mapping and Mining Monitoring"
           }
+        }
+      ]
+    },
+    "tech:autonomous-mega-port-operations-technology-4c76b3ee-1778-4ee8-9872-2a826a7ca419": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
+        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
+        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Race for Smart Ports",
+          "verdict": "persisted",
+          "about": {
+            "title": "The Race for Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
+        },
+        {
+          "year": 2024,
+          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
         }
       ]
     },
@@ -5299,9 +5928,8 @@
         "caption": "Drinkable water can be made where it is used, though output rate and the energy needed for release remain limits."
       },
       "description": [
-        "Atmospheric water harvesting (AWH) extracts potable water directly from ambient air, leveraging advanced sorbent materials such as metal-organic frameworks (MOFs), hygroscopic salts, and polymers. These materials can effectively capture water vapor even at relative humidity levels as low as 20 percent. The process typically involves adsorption, where water molecules bind to the sorbent, followed by desorption triggered by changes in temperature or pressure to release the captured water. Some systems also incorporate passive radiative cooling to facilitate condensation without external energy input.",
-        "AWH offers a paradigm shift from centralized water supply networks to decentralized, point-of-use generation. This makes it particularly valuable for remote locations, disaster relief efforts, and regions with underdeveloped water infrastructure. Current implementations range from pilot programs in arid environments to commercial products for residential and institutional use. Systems can be scaled from small household units producing a few liters daily to larger community or industrial installations, often integrated with renewable energy sources and smart building systems for autonomous water-energy management.",
-        "While AWH shows promise for water security in challenging environments, challenges remain in optimizing sorbent efficiency, reducing energy consumption for desorption, and achieving cost-effectiveness for widespread adoption. Current systems are often limited by the rate of water production and the initial capital investment required."
+        "Atmospheric water harvesting focuses on ultra-low-energy capture of atmospheric moisture using advanced sorbents—like metal-organic frameworks (MOFs) and engineered hydrogels—or passive radiative condensers rather than energy-intensive refrigeration.",
+        "Demonstrated in desert field trials and early commercial hydropanels, the technology offers a decentralized water source for arid and off-grid regions, though improving daily yield per kilogram of sorbent and cutting unit cost remain active research goals."
       ],
       "history": [
         {
@@ -5378,61 +6006,6 @@
         }
       ]
     },
-    "tech:autonomous-grid-orchestration-281fa271-42d5-4c7c-a390-67c14cbe94ef": {
-      "level": 5,
-      "explainer": "autonomous-grid-orchestration",
-      "explainer_text": {
-        "headline": "AI forecasts grid congestion and steers storage, loads and generation before it arrives.",
-        "caption": "Commands go out every few seconds to help grids absorb more renewable power, though deployments are still mainly pilots."
-      },
-      "description": [
-        "Autonomous Grid Orchestration platforms leverage AI, including reinforcement learning and model-predictive control, to manage complex power grids in real-time. These systems ingest diverse data streams such as SCADA, weather forecasts, distributed energy resource (DER) telemetry, and market signals. They then issue precise commands every few seconds to dispatch energy storage, adjust flexible loads, and control conventional generation. The platforms proactively forecast and mitigate issues like congestion, voltage instability, and inertia shortfalls by directly setting parameters for inverters and aggregators, all while adhering to regulatory requirements.",
-        "These advanced controllers are crucial for integrating high penetrations of renewable energy and managing the increasing complexity of DERs. Distribution system operators use them to coordinate resources like rooftop solar, EV charging, and community batteries. Independent System Operators (ISOs) are piloting these systems for ancillary services and automated frequency response. Microgrids, including those at campuses, military bases, and islands, rely on this orchestration for seamless operation and reliable islanding during grid disturbances.",
-        "Current deployments are primarily in pilot phases or specific operational environments, with TRL 5-6 reflecting validation in relevant settings. Significant progress is needed in rigorous digital twin testing, cybersecurity certification, and obtaining regulatory approval for AI-driven dispatch commands to advance to higher TRLs. The development of standards like IEEE 2030.5 and IEC 61850 for autonomous operation, alongside evolving \"AI in the control room\" guidelines, are key enablers for wider adoption."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1980-05",
-          "event": "MIT paper proposes Homeostatic Utility Control: distributed, automatic, price- and frequency-responsive balancing of supply and demand; described as new and untested",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1187602.htm",
-            "title": "Homeostatic Utility Control"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2004-02",
-          "event": "Reinforcement learning formulated as a framework to design power system stability control agents; case studies on a four-machine model, online and offline modes",
-          "confidence": "medium",
-          "source": {
-            "url": "https://orbi.uliege.be/handle/2268/9358",
-            "title": "Power systems stability control: Reinforcement learning framework"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2005",
-          "event": "Labein (MICROGRIDS EU project) agent-based micro grid management system, which handles control actions and monitoring of generation, storage and loads, tested on laboratory facilities under different micro grid configurations",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1109/FPS.2005.204230",
-            "title": "Agent based micro grid management system (2005 International Conference on Future Power Systems)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014",
-          "event": "MPC optimises operation of an experimental microgrid in Athens, Greece, and is reported feasible and effective",
-          "confidence": "low",
-          "source": {
-            "url": "https://econpapers.repec.org/RePEc:eee:appene:v:115:y:2014:i:c:p:37-46",
-            "title": "Use of model predictive control for experimental microgrid optimization"
-          }
-        }
-      ]
-    },
     "tech:robotic-drilling-rigs-3b29c274-324f-4bd9-8bf7-7733729d1de9": {
       "level": 8,
       "explainer": "robotic-drilling-rigs",
@@ -5488,80 +6061,80 @@
         }
       ]
     },
-    "tech:autonomous-mega-port-operations-technology-4c76b3ee-1778-4ee8-9872-2a826a7ca419": {
+    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
       "level": 9,
-      "explainer": "smart-ports-and-automated-terminals",
+      "explainer": "large-scale-seawater-reverse-osmosis-desalination",
       "explainer_text": {
-        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
-        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+        "headline": "Pressure pushes seawater against a membrane that lets water through and holds salt back.",
+        "caption": "In Israel, desalination now supplies over 80% of domestic drinking water."
       },
       "description": [
-        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
-        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
-        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+        "As of 2026, Israel operates six large Mediterranean Seawater Reverse Osmosis (SWRO) plants, with Sorek 2 commencing operations in March 2025. These facilities collectively possess a design capacity of approximately 797 million cubic meters per year, with Sorek 2 contributing 200 million cubic meters per year. Although Sorek 2 began at reduced capacity, it was still ramping up in early 2026. Desalination now accounts for over 80% of Israel's domestic drinking water supply, a testament to the technology's success in addressing national water scarcity.",
+        "Driven by the necessity to sustain a growing population with limited natural freshwater sources, Israel has become a leader in large-scale desalination. Facilities like Sorek are recognized globally for their efficiency and scale. The success in Israel has also led to the deployment of similar technologies internationally, with companies involved in building plants in other regions, such as the Carlsbad facility in California.",
+        "Further expansion is underway, with a new northern facility under construction as of 2026. The established operational capacity and the ongoing development underscore the maturity and critical importance of SWRO technology in ensuring water security for nations facing significant water stress."
       ],
       "history": [
         {
-          "level": 7,
-          "reached_on": "1993",
-          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "level": 1,
+          "reached_on": "1748",
+          "event": "Jean-Antoine Nollet first observed osmosis through a semi-permeable membrane, the principle behind reverse osmosis.",
           "confidence": "medium",
           "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
+            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
+            "title": "Reverse osmosis (history section)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1960",
+          "event": "Loeb and Sourirajan at UCLA made the first practical cellulose acetate RO membrane and filed a patent in 1960.",
+          "confidence": "low",
+          "source": {
+            "url": "https://samueli.ucla.edu/clean-water/",
+            "title": "Clean Water for All"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1997-06",
+          "event": "Mekorot's Eilat SWRO plant (10,000 m3/d, feed 80% seawater and 20% brackish RO brine) was commissioned and operated, Israel's first seawater RO plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/10/1110734.htm",
+            "title": "Salt production by the evaporation of SWRO brine in Eilat: a success story (Desalination 205, 2007)"
           }
         },
         {
           "level": 8,
-          "reached_on": "1993",
-          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "reached_on": "2002-11",
+          "event": "Ashkelon SWRO BOT agreement between Israel's water authority and the VID consortium (IDE, Veolia, Elran) took effect, with financial close in Jan 2003. This is Israel's first large-scale SWRO commercial contract.",
           "confidence": "medium",
           "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
+            "url": "https://infrastructure.greenstreet.com/articles/29948/israels-ashkelon-desalination-dbfo-project",
+            "title": "Israel's Ashkelon desalination DBFO project"
           }
         },
         {
           "level": 9,
-          "reached_on": "2025-01-08",
-          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "reached_on": "2016-07",
+          "event": "Israel got 55% of its domestic water from desalination, from several large SWRO plants (Ashkelon, Palmachim, Hadera, Sorek) with different operators.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
-            "title": "China ranks first globally in number of intelligent ports"
+            "url": "https://www.scientificamerican.com/article/israel-proves-the-desalination-era-is-here/",
+            "title": "Israel proves the desalination era is here"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "The Race for Smart Ports",
-          "verdict": "persisted",
+          "year": 2015,
+          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
+          "verdict": "miss",
           "about": {
-            "title": "The Race for Smart Ports",
+            "title": "Megascale Desalination",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
-        },
-        {
-          "year": 2024,
-          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
-        },
-        {
-          "year": 2025,
-          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
         }
       ]
     },
@@ -5826,5 +6399,43 @@
         }
       ]
     }
-  }
+  },
+  "compare_family": "Places with limits",
+  "compare_peers": [
+    {
+      "slug": "jordan-petra",
+      "name": "Petra Region",
+      "country": "Jordan",
+      "href": "/compare/saudi-red-sea/jordan-petra",
+      "brief_href": "/compare/saudi-red-sea/jordan-petra/brief"
+    },
+    {
+      "slug": "italy-venice",
+      "name": "City of Venice & Venetian Lagoon",
+      "country": "Italy",
+      "href": "/compare/saudi-red-sea/italy-venice",
+      "brief_href": "/compare/saudi-red-sea/italy-venice/brief"
+    },
+    {
+      "slug": "spain-barcelona",
+      "name": "City of Barcelona",
+      "country": "Spain",
+      "href": "/compare/saudi-red-sea/spain-barcelona",
+      "brief_href": "/compare/saudi-red-sea/spain-barcelona/brief"
+    },
+    {
+      "slug": "japan-kyoto",
+      "name": "City of Kyoto",
+      "country": "Japan",
+      "href": "/compare/saudi-red-sea/japan-kyoto",
+      "brief_href": "/compare/saudi-red-sea/japan-kyoto/brief"
+    },
+    {
+      "slug": "peru-machu-picchu",
+      "name": "Historic Sanctuary of Machu Picchu",
+      "country": "Peru",
+      "href": "/compare/saudi-red-sea/peru-machu-picchu",
+      "brief_href": "/compare/saudi-red-sea/peru-machu-picchu/brief"
+    }
+  ]
 }
