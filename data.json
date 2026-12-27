@@ -5766,157 +5766,167 @@
         }
       ]
     },
-    "tech:autonomous-mega-port-operations-technology-4c76b3ee-1778-4ee8-9872-2a826a7ca419": {
-      "level": 9,
-      "explainer": "smart-ports-and-automated-terminals",
+    "tech:precision-carbon-removal-restoration-03f7de59-a9ac-41e1-9ea5-824dfa50bd7a": {
+      "level": 8,
+      "explainer": "precision-carbon-removal-restoration",
       "explainer_text": {
-        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
-        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+        "headline": "Drones plant seed pods suited to the ground, and added microbes help the soil take up carbon.",
+        "caption": "Sensors track growth and stored carbon, so carbon credits can rest on measured data."
       },
       "description": [
-        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
-        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
-        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+        "Precision carbon-removal platforms integrate remote sensing, AI planning, and robotics to accelerate reforestation and ecosystem repair. Drone swarms analyze soil conditions and biodiversity, then deploy optimized seed pods for rapid planting in challenging terrains. Bioengineered organisms, including algae and microbial inoculants, are employed to enhance carbon uptake and soil health. LoRa sensors provide real-time monitoring of growth and carbon sequestration, feeding into Measurement, Reporting, and Verification (MRV) systems.",
+        "Companies are piloting these technologies for restoring fire-scarred forests, mangroves, and grasslands, often in collaboration with local communities. Agricultural applications focus on rebuilding soil carbon while improving crop yields. The demand for high-quality, data-rich carbon credits is driving investment into these projects, ensuring permanence and demonstrating co-benefits.",
+        "Technology readiness is TRL 6. While core components like drones, genomics, and MRV tools are mature, scaling faces hurdles related to nursery capacity, seed sourcing, permitting processes, and establishing long-term stewardship models. Developing standardized protocols and robust community governance frameworks is crucial for respecting land rights and biodiversity. As carbon markets increasingly emphasize quality and governments support nature-based solutions, precision restoration is poised to become a significant component of climate infrastructure."
       ],
       "history": [
         {
-          "level": 7,
-          "reached_on": "1993",
-          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "level": 2,
+          "reached_on": "2014-09",
+          "event": "BioCarbon Engineering's patent family 'Techniques for automated planting' (priority 2014-09-23, filed 2015-09-23) describes UAV delivery of planting pods for reforestation.",
           "confidence": "medium",
           "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
+            "url": "https://patents.google.com/patent/US11337358B2/en",
+            "title": "US11337358B2 - Techniques for automated planting"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2015-02-20",
+          "event": "BioCarbon Engineering, in a press interview at the Drones for Good competition, said its drone-planting method had been tested only in the lab. This is the earliest public report of its bench system.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nbcnews.com/tech/innovation/eco-drones-aid-researchers-fight-save-environment-n309131",
+            "title": "Eco-Drones Aid Researchers in Fight to Save the Environment"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2015-06",
+          "event": "BioCarbon Engineering tested drone planting in June 2015 and reported 75% uptake of planted eucalyptus, against about 8% for dry seed dispersal from the air.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.huffpost.com/entry/using-ex-military-drones_b_8414532",
+            "title": "Using ex-military drones to plant trees (blog by Stella Mikhailova, University of Bath)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-06",
+          "event": "BioCarbon Engineering trialled its seed-pod planting drone on coal-mined land in Dungog, NSW, and planted 5,000 trees in a day.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nationalgeographic.com/science/article/drones-plant-trees-deforestation-environment",
+            "title": "Drones Spray Tree Seeds From the Sky to Fight Deforestation"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-11",
+          "event": "BioCarbon Engineering started large-scale drone mangrove planting in the Ayeyarwady Delta, over 600 acres, with Worldview International Foundation and local villagers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.nationalgeographic.com/science/article/drones-plant-trees-deforestation-environment",
+            "title": "Drones Spray Tree Seeds From the Sky to Fight Deforestation"
           }
         },
         {
           "level": 8,
-          "reached_on": "1993",
-          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "reached_on": "2019-02",
+          "event": "DroneSeed signed its first paid drone-swarm replanting project with a top-five US timber company (Grave Creek Fire, Oregon) and a rangeland restoration contract with The Nature Conservancy Oregon, paid per acre.",
           "confidence": "medium",
           "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-01-08",
-          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
-            "title": "China ranks first globally in number of intelligent ports"
+            "url": "https://www.suasnews.com/2019/02/first-of-their-kind-drone-swarms-to-restore-oregon-rangelands/",
+            "title": "First-of-Their-Kind Drone Swarms to Restore Oregon Rangelands"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "The Race for Smart Ports",
-          "verdict": "persisted",
-          "about": {
-            "title": "The Race for Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
-        },
-        {
-          "year": 2024,
-          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
-        },
-        {
           "year": 2025,
-          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "statement": "As climate change accelerates ecosystem degradation, advanced restoration technologies are emerging to rebuild forests, coastlines, and wetlands.",
           "verdict": null,
           "about": {
-            "title": "Smart Ports",
-            "relation": "same"
+            "title": "Earth Engineering",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-364"
         }
       ]
     },
-    "tech:autonomous-port-maritime-logistics-technology-72cab317-a7f7-4936-9a26-efb0abd79824": {
+    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
       "level": 9,
-      "explainer": "smart-ports-and-automated-terminals",
+      "explainer": "large-scale-seawater-reverse-osmosis-desalination",
       "explainer_text": {
-        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
-        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+        "headline": "Pressure pushes seawater against a membrane that lets water through and holds salt back.",
+        "caption": "In Israel, desalination now supplies over 80% of domestic drinking water."
       },
       "description": [
-        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
-        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
-        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+        "As of 2026, Israel operates six large Mediterranean Seawater Reverse Osmosis (SWRO) plants, with Sorek 2 commencing operations in March 2025. These facilities collectively possess a design capacity of approximately 797 million cubic meters per year, with Sorek 2 contributing 200 million cubic meters per year. Although Sorek 2 began at reduced capacity, it was still ramping up in early 2026. Desalination now accounts for over 80% of Israel's domestic drinking water supply, a testament to the technology's success in addressing national water scarcity.",
+        "Driven by the necessity to sustain a growing population with limited natural freshwater sources, Israel has become a leader in large-scale desalination. Facilities like Sorek are recognized globally for their efficiency and scale. The success in Israel has also led to the deployment of similar technologies internationally, with companies involved in building plants in other regions, such as the Carlsbad facility in California.",
+        "Further expansion is underway, with a new northern facility under construction as of 2026. The established operational capacity and the ongoing development underscore the maturity and critical importance of SWRO technology in ensuring water security for nations facing significant water stress."
       ],
       "history": [
         {
-          "level": 7,
-          "reached_on": "1993",
-          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "level": 1,
+          "reached_on": "1748",
+          "event": "Jean-Antoine Nollet first observed osmosis through a semi-permeable membrane, the principle behind reverse osmosis.",
           "confidence": "medium",
           "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
+            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
+            "title": "Reverse osmosis (history section)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1960",
+          "event": "Loeb and Sourirajan at UCLA made the first practical cellulose acetate RO membrane and filed a patent in 1960.",
+          "confidence": "low",
+          "source": {
+            "url": "https://samueli.ucla.edu/clean-water/",
+            "title": "Clean Water for All"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1997-06",
+          "event": "Mekorot's Eilat SWRO plant (10,000 m3/d, feed 80% seawater and 20% brackish RO brine) was commissioned and operated, Israel's first seawater RO plant.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/10/1110734.htm",
+            "title": "Salt production by the evaporation of SWRO brine in Eilat: a success story (Desalination 205, 2007)"
           }
         },
         {
           "level": 8,
-          "reached_on": "1993",
-          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "reached_on": "2002-11",
+          "event": "Ashkelon SWRO BOT agreement between Israel's water authority and the VID consortium (IDE, Veolia, Elran) took effect, with financial close in Jan 2003. This is Israel's first large-scale SWRO commercial contract.",
           "confidence": "medium",
           "source": {
-            "url": "https://hhla.de/en/magazine/agv-development",
-            "title": "A career review of AGVs: technology takes over ports"
+            "url": "https://infrastructure.greenstreet.com/articles/29948/israels-ashkelon-desalination-dbfo-project",
+            "title": "Israel's Ashkelon desalination DBFO project"
           }
         },
         {
           "level": 9,
-          "reached_on": "2025-01-08",
-          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "reached_on": "2016-07",
+          "event": "Israel got 55% of its domestic water from desalination, from several large SWRO plants (Ashkelon, Palmachim, Hadera, Sorek) with different operators.",
           "confidence": "medium",
           "source": {
-            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
-            "title": "China ranks first globally in number of intelligent ports"
+            "url": "https://www.scientificamerican.com/article/israel-proves-the-desalination-era-is-here/",
+            "title": "Israel proves the desalination era is here"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "The Race for Smart Ports",
-          "verdict": "persisted",
+          "year": 2015,
+          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
+          "verdict": "miss",
           "about": {
-            "title": "The Race for Smart Ports",
+            "title": "Megascale Desalination",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
-        },
-        {
-          "year": 2024,
-          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
-        },
-        {
-          "year": 2025,
-          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Smart Ports",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
         }
       ]
     },
@@ -6003,225 +6013,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-361"
-        }
-      ]
-    },
-    "tech:robotic-drilling-rigs-3b29c274-324f-4bd9-8bf7-7733729d1de9": {
-      "level": 8,
-      "explainer": "robotic-drilling-rigs",
-      "explainer_text": {
-        "headline": "Robotics and computer vision handle work on the rig floor, so fewer people stand near the drilling.",
-        "caption": "Exposure to the hazardous zone falls, though many advances still automate single parts, such as pipe feeding, rather than the whole rig."
-      },
-      "description": [
-        "Robotic drilling rigs represent an advancement in automated extraction, utilizing computer vision and robotics to significantly reduce human intervention in drilling operations. The primary benefit lies in the removal of personnel from hazardous zones, a critical safety improvement in the mining and heavy industry sector. As of late 2026, this technology is increasingly integrated into rig-floor automation, with the rig itself performing the core drilling tasks while human oversight is minimized.",
-        "The growth of robotic drilling rigs is a direct response to the need for enhanced safety and efficiency in extraction. By automating complex and dangerous tasks, these systems allow for operations to continue with fewer personnel in immediate proximity to the drilling activity. This shift is enabled by sophisticated robotic systems and advanced computer vision, which provide the necessary precision and control for autonomous operation. The focus remains on the rig performing the work, thereby directly addressing the reduction of human exposure to risk.",
-        "While the concept of automated drilling is maturing, with prototypes demonstrated in operational environments, the widespread commercial deployment of fully robotic drilling rigs is still developing. Current advancements often focus on specific components, such as automated pipe feeders, rather than complete rig automation. The technology's progression is marked by its increasing presence on rig floors, signifying a move towards greater autonomy and reduced human involvement in hazardous extraction activities."
-      ],
-      "history": [
-        {
-          "level": 4,
-          "reached_on": "2013-04-11",
-          "event": "Robotic Drilling Systems (formerly Seabed Rig) reported a working prototype of its all-electric drill floor robot, built before the 2015 Ullrigg installation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.offshore-mag.com/equipment-engineering/article/16761413/all-electric-industrial-robot-aims-to-improve-quality-efficiency-safety",
-            "title": "All-electric industrial robot aims to improve quality, efficiency, safety"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015",
-          "event": "Robotic Drilling Systems installed a drill floor robot at the Ullrigg test rig in Stavanger, where it ran for about two years; the full four-robot system was shown in Sandnes in 2016.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://investinor.no/en/?p=4056",
-            "title": "Investinor: Robotic Drilling Systems"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021",
-          "event": "Nabors' Pace-R801, billed as the first fully automated land rig with Canrig robotics, drilled its first well in the Permian Basin and a first well on an ExxonMobil pad by 18 October 2021.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://jpt.spe.org/a-robot-takes-over-the-drilling-floor",
-            "title": "Drilling automation: A robot takes over the drilling floor"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-09",
-          "event": "H&P placed an initial order with NOV for the ATOM RTX robotic rig floor package, which NOV launched in 2022; Precision Drilling's system went live in the field in Q1 2024.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://drillingcontractor.org/advanced-robotics-enable-revolution-on-the-rig-floor-74442",
-            "title": "Advanced robotics enable revolution on the rig floor"
-          }
-        }
-      ]
-    },
-    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
-      "level": 9,
-      "explainer": "large-scale-seawater-reverse-osmosis-desalination",
-      "explainer_text": {
-        "headline": "Pressure pushes seawater against a membrane that lets water through and holds salt back.",
-        "caption": "In Israel, desalination now supplies over 80% of domestic drinking water."
-      },
-      "description": [
-        "As of 2026, Israel operates six large Mediterranean Seawater Reverse Osmosis (SWRO) plants, with Sorek 2 commencing operations in March 2025. These facilities collectively possess a design capacity of approximately 797 million cubic meters per year, with Sorek 2 contributing 200 million cubic meters per year. Although Sorek 2 began at reduced capacity, it was still ramping up in early 2026. Desalination now accounts for over 80% of Israel's domestic drinking water supply, a testament to the technology's success in addressing national water scarcity.",
-        "Driven by the necessity to sustain a growing population with limited natural freshwater sources, Israel has become a leader in large-scale desalination. Facilities like Sorek are recognized globally for their efficiency and scale. The success in Israel has also led to the deployment of similar technologies internationally, with companies involved in building plants in other regions, such as the Carlsbad facility in California.",
-        "Further expansion is underway, with a new northern facility under construction as of 2026. The established operational capacity and the ongoing development underscore the maturity and critical importance of SWRO technology in ensuring water security for nations facing significant water stress."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1748",
-          "event": "Jean-Antoine Nollet first observed osmosis through a semi-permeable membrane, the principle behind reverse osmosis.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
-            "title": "Reverse osmosis (history section)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1960",
-          "event": "Loeb and Sourirajan at UCLA made the first practical cellulose acetate RO membrane and filed a patent in 1960.",
-          "confidence": "low",
-          "source": {
-            "url": "https://samueli.ucla.edu/clean-water/",
-            "title": "Clean Water for All"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1997-06",
-          "event": "Mekorot's Eilat SWRO plant (10,000 m3/d, feed 80% seawater and 20% brackish RO brine) was commissioned and operated, Israel's first seawater RO plant.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/10/1110734.htm",
-            "title": "Salt production by the evaporation of SWRO brine in Eilat: a success story (Desalination 205, 2007)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2002-11",
-          "event": "Ashkelon SWRO BOT agreement between Israel's water authority and the VID consortium (IDE, Veolia, Elran) took effect, with financial close in Jan 2003. This is Israel's first large-scale SWRO commercial contract.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://infrastructure.greenstreet.com/articles/29948/israels-ashkelon-desalination-dbfo-project",
-            "title": "Israel's Ashkelon desalination DBFO project"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2016-07",
-          "event": "Israel got 55% of its domestic water from desalination, from several large SWRO plants (Ashkelon, Palmachim, Hadera, Sorek) with different operators.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.scientificamerican.com/article/israel-proves-the-desalination-era-is-here/",
-            "title": "Israel proves the desalination era is here"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
-          "verdict": "miss",
-          "about": {
-            "title": "Megascale Desalination",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
-        }
-      ]
-    },
-    "tech:precision-carbon-removal-restoration-03f7de59-a9ac-41e1-9ea5-824dfa50bd7a": {
-      "level": 8,
-      "explainer": "precision-carbon-removal-restoration",
-      "explainer_text": {
-        "headline": "Drones plant seed pods suited to the ground, and added microbes help the soil take up carbon.",
-        "caption": "Sensors track growth and stored carbon, so carbon credits can rest on measured data."
-      },
-      "description": [
-        "Precision carbon-removal platforms integrate remote sensing, AI planning, and robotics to accelerate reforestation and ecosystem repair. Drone swarms analyze soil conditions and biodiversity, then deploy optimized seed pods for rapid planting in challenging terrains. Bioengineered organisms, including algae and microbial inoculants, are employed to enhance carbon uptake and soil health. LoRa sensors provide real-time monitoring of growth and carbon sequestration, feeding into Measurement, Reporting, and Verification (MRV) systems.",
-        "Companies are piloting these technologies for restoring fire-scarred forests, mangroves, and grasslands, often in collaboration with local communities. Agricultural applications focus on rebuilding soil carbon while improving crop yields. The demand for high-quality, data-rich carbon credits is driving investment into these projects, ensuring permanence and demonstrating co-benefits.",
-        "Technology readiness is TRL 6. While core components like drones, genomics, and MRV tools are mature, scaling faces hurdles related to nursery capacity, seed sourcing, permitting processes, and establishing long-term stewardship models. Developing standardized protocols and robust community governance frameworks is crucial for respecting land rights and biodiversity. As carbon markets increasingly emphasize quality and governments support nature-based solutions, precision restoration is poised to become a significant component of climate infrastructure."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2014-09",
-          "event": "BioCarbon Engineering's patent family 'Techniques for automated planting' (priority 2014-09-23, filed 2015-09-23) describes UAV delivery of planting pods for reforestation.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US11337358B2/en",
-            "title": "US11337358B2 - Techniques for automated planting"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2015-02-20",
-          "event": "BioCarbon Engineering, in a press interview at the Drones for Good competition, said its drone-planting method had been tested only in the lab. This is the earliest public report of its bench system.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nbcnews.com/tech/innovation/eco-drones-aid-researchers-fight-save-environment-n309131",
-            "title": "Eco-Drones Aid Researchers in Fight to Save the Environment"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2015-06",
-          "event": "BioCarbon Engineering tested drone planting in June 2015 and reported 75% uptake of planted eucalyptus, against about 8% for dry seed dispersal from the air.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.huffpost.com/entry/using-ex-military-drones_b_8414532",
-            "title": "Using ex-military drones to plant trees (blog by Stella Mikhailova, University of Bath)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-06",
-          "event": "BioCarbon Engineering trialled its seed-pod planting drone on coal-mined land in Dungog, NSW, and planted 5,000 trees in a day.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nationalgeographic.com/science/article/drones-plant-trees-deforestation-environment",
-            "title": "Drones Spray Tree Seeds From the Sky to Fight Deforestation"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-11",
-          "event": "BioCarbon Engineering started large-scale drone mangrove planting in the Ayeyarwady Delta, over 600 acres, with Worldview International Foundation and local villagers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.nationalgeographic.com/science/article/drones-plant-trees-deforestation-environment",
-            "title": "Drones Spray Tree Seeds From the Sky to Fight Deforestation"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2019-02",
-          "event": "DroneSeed signed its first paid drone-swarm replanting project with a top-five US timber company (Grave Creek Fire, Oregon) and a rangeland restoration contract with The Nature Conservancy Oregon, paid per acre.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.suasnews.com/2019/02/first-of-their-kind-drone-swarms-to-restore-oregon-rangelands/",
-            "title": "First-of-Their-Kind Drone Swarms to Restore Oregon Rangelands"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As climate change accelerates ecosystem degradation, advanced restoration technologies are emerging to rebuild forests, coastlines, and wetlands.",
-          "verdict": null,
-          "about": {
-            "title": "Earth Engineering",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-364"
         }
       ]
     },
@@ -6396,6 +6187,215 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-287"
+        }
+      ]
+    },
+    "tech:autonomous-mega-port-operations-technology-4c76b3ee-1778-4ee8-9872-2a826a7ca419": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
+        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
+        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Race for Smart Ports",
+          "verdict": "persisted",
+          "about": {
+            "title": "The Race for Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
+        },
+        {
+          "year": 2024,
+          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+        }
+      ]
+    },
+    "tech:autonomous-port-maritime-logistics-technology-72cab317-a7f7-4936-9a26-efb0abd79824": {
+      "level": 9,
+      "explainer": "smart-ports-and-automated-terminals",
+      "explainer_text": {
+        "headline": "One software system directs every move, from the ship to a chosen slot in the stack.",
+        "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
+      },
+      "description": [
+        "As of April 2026, Qingdao's automated container terminal, operated by Shandong Port Group, has set world productivity records 13 times. This facility utilizes automated guided vehicles (AGVs), robotic cranes, and AI-driven scheduling systems. Machine learning optimizes container placement in real time, with in-house systems reducing stacking turnover by 5.14%. The terminal's overall operational efficiency is 30% higher than traditional ports.",
+        "China is the leading nation in automated terminal development, with 60 such facilities as of January 2025 and a target of 90 by 2030. The country is actively exporting its automated port technology and supporting infrastructure development in other nations. COSCO Shipping's Xiamen Ocean Gate terminal, operational by July 2026, is notable for its fully independent intellectual property in automated cranes, AGVs, and unmanned trucks.",
+        "While hardware export is common, China is also exporting its terminal operating systems to ports in Brazil, Sri Lanka, Greece, Italy, and Turkey. Recent hardware additions include Kalmar hybrid automatic container carriers received by Victoria International Container Terminal in Melbourne in May 2026. The widespread adoption and continuous improvement in operational metrics confirm the technology's maturity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "1993",
+          "event": "ECT's Delta Terminal in Rotterdam ran a fleet of 58 Gottwald AGVs between quay cranes and yard cranes, the first automated container terminal in real operation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1993",
+          "event": "ECT Delta Terminal in Rotterdam began commercial operation with a fleet of 58 Gottwald AGVs under central control, the first automated container terminal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://hhla.de/en/magazine/agv-development",
+            "title": "A career review of AGVs: technology takes over ports"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-01-08",
+          "event": "China's Ministry of Transport reported 52 automated container and dry bulk terminals built, with the number built and under construction the highest in the world.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.people.cn/n3/2025/0108/c90000-20263311.html",
+            "title": "China ranks first globally in number of intelligent ports"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Race for Smart Ports",
+          "verdict": "persisted",
+          "about": {
+            "title": "The Race for Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-589"
+        },
+        {
+          "year": 2024,
+          "statement": "The congestion at ports that arose during the pandemic has begun to ease, but concerns about the future have companies looking for new shipping routes, new devices for monitoring congestion, new smart technology implementation, and new ways to expedite loading and unloading.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-672"
+        },
+        {
+          "year": 2025,
+          "statement": "Smart ports leverage advanced technologies to enhance operational efficiency, supply chain integration, and environmental sustainability.",
+          "verdict": null,
+          "about": {
+            "title": "Smart Ports",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-653"
+        }
+      ]
+    },
+    "tech:robotic-drilling-rigs-3b29c274-324f-4bd9-8bf7-7733729d1de9": {
+      "level": 8,
+      "explainer": "robotic-drilling-rigs",
+      "explainer_text": {
+        "headline": "Robotics and computer vision handle work on the rig floor, so fewer people stand near the drilling.",
+        "caption": "Exposure to the hazardous zone falls, though many advances still automate single parts, such as pipe feeding, rather than the whole rig."
+      },
+      "description": [
+        "Robotic drilling rigs represent an advancement in automated extraction, utilizing computer vision and robotics to significantly reduce human intervention in drilling operations. The primary benefit lies in the removal of personnel from hazardous zones, a critical safety improvement in the mining and heavy industry sector. As of late 2026, this technology is increasingly integrated into rig-floor automation, with the rig itself performing the core drilling tasks while human oversight is minimized.",
+        "The growth of robotic drilling rigs is a direct response to the need for enhanced safety and efficiency in extraction. By automating complex and dangerous tasks, these systems allow for operations to continue with fewer personnel in immediate proximity to the drilling activity. This shift is enabled by sophisticated robotic systems and advanced computer vision, which provide the necessary precision and control for autonomous operation. The focus remains on the rig performing the work, thereby directly addressing the reduction of human exposure to risk.",
+        "While the concept of automated drilling is maturing, with prototypes demonstrated in operational environments, the widespread commercial deployment of fully robotic drilling rigs is still developing. Current advancements often focus on specific components, such as automated pipe feeders, rather than complete rig automation. The technology's progression is marked by its increasing presence on rig floors, signifying a move towards greater autonomy and reduced human involvement in hazardous extraction activities."
+      ],
+      "history": [
+        {
+          "level": 4,
+          "reached_on": "2013-04-11",
+          "event": "Robotic Drilling Systems (formerly Seabed Rig) reported a working prototype of its all-electric drill floor robot, built before the 2015 Ullrigg installation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.offshore-mag.com/equipment-engineering/article/16761413/all-electric-industrial-robot-aims-to-improve-quality-efficiency-safety",
+            "title": "All-electric industrial robot aims to improve quality, efficiency, safety"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015",
+          "event": "Robotic Drilling Systems installed a drill floor robot at the Ullrigg test rig in Stavanger, where it ran for about two years; the full four-robot system was shown in Sandnes in 2016.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://investinor.no/en/?p=4056",
+            "title": "Investinor: Robotic Drilling Systems"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021",
+          "event": "Nabors' Pace-R801, billed as the first fully automated land rig with Canrig robotics, drilled its first well in the Permian Basin and a first well on an ExxonMobil pad by 18 October 2021.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://jpt.spe.org/a-robot-takes-over-the-drilling-floor",
+            "title": "Drilling automation: A robot takes over the drilling floor"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-09",
+          "event": "H&P placed an initial order with NOV for the ATOM RTX robotic rig floor package, which NOV launched in 2022; Precision Drilling's system went live in the field in Q1 2024.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://drillingcontractor.org/advanced-robotics-enable-revolution-on-the-rig-floor-74442",
+            "title": "Advanced robotics enable revolution on the rig floor"
+          }
         }
       ]
     }
