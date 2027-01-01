@@ -3546,6 +3546,8 @@
         "caption": "A neural network on a phone or field device can flag it offline, with accuracy that depends on local training data."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Smartphones, field cameras and drones supply images of plants. A neural network trained on labeled examples of healthy and affected crops classifies what it sees. Near-infrared and thermal readings can reveal stress, such as changes in leaf temperature, that the eye misses. The model can run offline on a phone or field device.",
         "Farmers can get a diagnosis in the field without waiting for an agronomist or a laboratory test. Accuracy depends on training data that matches the local conditions, crop varieties and disease strains."
       ],
@@ -3620,6 +3622,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -3726,6 +3730,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -3802,6 +3808,8 @@
         "caption": "Each new reading revises the forecast, which helps utilities decide which power plants to run."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The forecasting model, typically a deep neural network, takes in past demand, weather, consumer behavior, the layout of the grid and live sensor readings. It learns how these factors combine, including effects that do not rise in a straight line. Its output is the expected load over several time spans, revised as new readings arrive.",
         "Grid operators and utilities use the forecasts to decide which power plants to run and when to ask customers to use less. Unlike methods built on historical averages and simple statistics, the model can follow many interacting causes of demand at once."
       ],
@@ -3886,6 +3894,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -3972,6 +3982,8 @@
         "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Virtual visits reach a headset as 360° video or as a digital replica of the site, built with photogrammetry and laser scanning. In a telepresence visit, the person instead controls a robot at the destination, looking around and moving through the place. Spatial audio and haptic feedback can add sound and touch.",
         "The purpose is to open museums, heritage sites and natural parks to people who do not travel there. It can also spare fragile places some of the wear that visitors cause."
       ],
@@ -4038,6 +4050,8 @@
         "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
         "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
       ],
@@ -4072,38 +4086,20 @@
         "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
         "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "reached_on": "2002",
+          "event": "Beale and Briggs reported MAGUS, a GIS tool that helps wheelchair users plan routes around urban barriers. It drew on wheelchair users' knowledge of those barriers, and the project applied and tested it in Northampton, UK.",
           "confidence": "medium",
           "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+            "url": "https://dl.gi.de/items/75b78fd4-ef26-4522-a567-f46d37e5202e/full",
+            "title": "A GIS-based Route Mapping Tool for Disabled Access in Urban Environments"
           }
         },
         {
@@ -4158,6 +4154,8 @@
         "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
         "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
       ],
@@ -4264,6 +4262,8 @@
         "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
       },
       "description": [
+        "A prototype works in real conditions, but we found no use outside tests.",
+        "No record yet: Cost, Fiction.",
         "A solid-state transformer converts incoming power in stages and switches it at a frequency far above that of the grid. High frequency allows a much smaller magnetic core, which still isolates the two sides. Control electronics regulate the output voltage and steer power in either direction, with AC or DC connections.",
         "The job is to link grids, chargers, solar panels, storage and data centers while actively controlling voltage, which a passive transformer cannot do. Its limit comes from the electronics: the design can fail in more ways than an iron-core transformer, especially under grid faults."
       ],
@@ -4360,6 +4360,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -4496,6 +4498,8 @@
         "caption": "Sound, camera, satellite and eDNA data from remote areas can raise early alerts for illegal logging, poaching or deforestation."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The monitoring network gathers data from acoustic sensors, camera traps, satellite imagery and eDNA samples, which hold genetic traces left by organisms. Machine learning models recognize animals in images and classify recorded sounds, including specific calls or distress signals. The same analysis picks out threats, such as the noise of a chainsaw, and can send an alert to rangers.",
         "It is meant to watch large or remote areas continuously, where traditional surveys send specialists to cover small areas at infrequent intervals. Early warnings of illegal logging, poaching or deforestation give authorities a chance to step in before the damage grows."
       ],
@@ -4560,6 +4564,9 @@
         "caption": "Commands go out every few seconds to help grids absorb more renewable power, though deployments are still mainly pilots."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The control software reads live grid measurements, weather forecasts, market signals and data from small local resources such as rooftop solar. Reinforcement learning or model-predictive control, which plans ahead using a model of the grid, chooses the next actions. Commands then go every few seconds to batteries, adjustable loads, generators and the inverters that connect equipment to the grid.",
         "Its job is to head off congestion and voltage instability before they occur, so that a grid can absorb more variable renewable power. It can also keep a local microgrid running on its own when the wider grid is disturbed."
       ],
@@ -4614,6 +4621,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -4740,6 +4749,8 @@
         "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "A closed-loop circuit collects used process water from a mine or industrial plant. Thickening settles out solids, then ultrafiltration, reverse osmosis and ion exchange remove finer particles and dissolved substances. Sensors track acidity, dissolved solids and chemicals, so treatment adjusts automatically before the water goes back to work.",
         "Mines and heavy industry use these circuits to depend less on rivers or municipal supply, especially in dry areas. Reusing water, instead of discharging it after one pass, also lowers the risk tied to discharge permits."
       ],
@@ -4764,6 +4775,8 @@
         "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
         "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
       ],
@@ -4830,6 +4843,8 @@
         "caption": "Surveys can detect animals without catching or trapping them, and accurate names depend on a comprehensive reference database."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Field teams collect water, soil or air samples that hold shed skin cells, scales, feces or mucus. In the laboratory, PCR copies the DNA in these traces and high-throughput sequencing reads it. Matching the sequences against a reference database shows which species left them.",
         "Surveys use it to record which species are present, spot invasive ones and follow recovery on restored land, without catching or seeing animals. A species missing from the reference database cannot be named, and a detection does not prove that it lives at the sampled spot."
       ],
@@ -4936,6 +4951,8 @@
         "caption": "Growers see how conditions differ across a field and can act on the patch that needs it, instead of relying on a few readings."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "Sensor nodes placed in fields and farm buildings take readings of local conditions and machinery. They send the data over long-range, low-power radio or cellular links, such as LoRaWAN or NB-IoT. Some nodes process readings themselves and raise an alert at once, without waiting for a central system.",
         "Continuous readings replace occasional samples taken by hand. Growers can see how conditions differ across a field and treat only the patch that needs it. Monitoring machinery also helps them service equipment before it fails."
       ],
@@ -5122,6 +5139,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -5208,6 +5227,8 @@
         "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "A grid-forming inverter's control software sets the voltage and frequency at its connection, instead of copying a signal already on the grid. Algorithms make it behave like a spinning generator, including inertia, which is resistance to sudden frequency changes. Fast current limiting restrains its output during faults.",
         "These inverters help keep grids stable where few spinning generators are running. They can also run an isolated section of grid and restart a network after a blackout, which inverters that only follow the grid are not designed to do."
       ],
@@ -5304,6 +5325,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -5440,6 +5463,8 @@
         "caption": "Weeds are spot-treated and crops are fed one by one, and companies report significant cuts in herbicide use."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Each robot locates itself by satellite positioning and maps its surroundings with cameras and sensors such as lidar. Vision models tell crops from weeds, judge plant health and spot ripe produce. Tools on the robot then spray, feed or pick the individual plant, and several robots can share tasks over a wireless mesh network.",
         "These machines take on repetitive field work where labor is scarce. Instead of treating a whole field alike, they apply herbicide or nutrients only where a plant needs it. Their light weight also presses the soil less than heavy machinery does."
       ],
@@ -5518,77 +5543,6 @@
         }
       ]
     },
-    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
-      "level": 9,
-      "description": [
-        "A plant draws in seawater and filters out solids and organisms. High-pressure pumps drive it through many membrane modules, against the natural direction of osmosis. Fresh water passes through and is treated before supply, while salt stays behind in concentrated brine. Energy recovery devices transfer pressure from the brine back into the process for reuse.",
-        "These plants supply drinking water from the sea using less energy than methods that evaporate it. The limit comes from separation itself: pumping against osmosis takes a large, continuous energy supply, and the rejected salt leaves as brine that can harm marine life."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1953",
-          "event": "C. E. Reid of the University of Florida first proposed the concept of reverse osmosis for seawater desalination.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.inozner.com/news/the-development-journey-of-reverse-osmosis/",
-            "title": "The Development Journey of Reverse Osmosis"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1955",
-          "event": "Researchers at UCLA and the University of Florida desalinated seawater with membranes in the mid-1950s. The water flux was too low for commercial use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
-            "title": "Reverse osmosis"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1969-04",
-          "event": "A UCLA-built reverse osmosis plant went on line in La Jolla and turned seawater of 35,000 ppm salt into water at drinking level in one pass.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://samueli.ucla.edu/1965-1974/",
-            "title": "1965-1974"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1974",
-          "event": "The first seawater reverse osmosis desalination plant came into operation, in Bermuda.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://timelines.issarice.com/wiki/Timeline_of_water_desalination",
-            "title": "Timeline of water desalination"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2000",
-          "event": "From 2000, almost all new desalination plants, especially large ones, were seawater reverse osmosis plants. Several firms supply the membranes.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2077-0375/11/2/138",
-            "title": "Advanced Technologies for Stabilization and High Performance of Seawater RO Membrane Desalination Plants"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
-          "verdict": "miss",
-          "about": {
-            "title": "Megascale Desalination",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
-        }
-      ]
-    },
     "tech:mangrove-restoration-blue-carbon-technology-7668a487-78f8-48cc-9dc8-3616be46c043": {
       "level": 8,
       "explainer": "mangrove-restoration-blue-carbon-technology",
@@ -5597,6 +5551,8 @@
         "caption": "Restoring mangroves also protects the coast, and satellite, drone and ground data verify the carbon for credits."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Mangrove restoration repairs the conditions these tidal forests need, above all the rhythm of flooding, so seedlings settle naturally or survive after planting. Projects then estimate the carbon gained in trees and soil against a baseline. Satellite, drone and ground data help verify the gain, which is sold as carbon credits.",
         "The work aims to store carbon and protect coasts. Its limit is water: where a site stays too wet, no mangrove can grow there, whether planted or natural."
       ],
@@ -5671,6 +5627,8 @@
         "caption": "Sensors track growth and stored carbon, so carbon credits can rest on measured data."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Drones survey soil and biodiversity, and planning software matches seed pods to local conditions. Drone swarms then fire the pods onto the ground, sometimes with microbes that help the soil take up carbon. Sensors in the field track plant growth and stored carbon over time.",
         "The method is built for steep or hard-to-reach land, such as burned forest or mined ground, where planting by hand is slow. It also produces data to back carbon credits. A dropped seed still has to germinate, and seeding can go only as far as the seed supply."
       ],
@@ -5769,6 +5727,79 @@
         }
       ]
     },
+    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
+      "level": 9,
+      "description": [
+        "It is fully proven, and it is the standard choice: 70% of global installed desalination capacity.",
+        "No record yet: Dependencies.",
+        "A plant draws in seawater and filters out solids and organisms. High-pressure pumps drive it through many membrane modules, against the natural direction of osmosis. Fresh water passes through and is treated before supply, while salt stays behind in concentrated brine. Energy recovery devices transfer pressure from the brine back into the process for reuse.",
+        "These plants supply drinking water from the sea using less energy than methods that evaporate it. The limit comes from separation itself: pumping against osmosis takes a large, continuous energy supply, and the rejected salt leaves as brine that can harm marine life."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1953",
+          "event": "C. E. Reid of the University of Florida first proposed the concept of reverse osmosis for seawater desalination.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.inozner.com/news/the-development-journey-of-reverse-osmosis/",
+            "title": "The Development Journey of Reverse Osmosis"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1955",
+          "event": "Researchers at UCLA and the University of Florida desalinated seawater with membranes in the mid-1950s. The water flux was too low for commercial use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
+            "title": "Reverse osmosis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1969-04",
+          "event": "A UCLA-built reverse osmosis plant went on line in La Jolla and turned seawater of 35,000 ppm salt into water at drinking level in one pass.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://samueli.ucla.edu/1965-1974/",
+            "title": "1965-1974"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1974",
+          "event": "The first seawater reverse osmosis desalination plant came into operation, in Bermuda.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://timelines.issarice.com/wiki/Timeline_of_water_desalination",
+            "title": "Timeline of water desalination"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2000",
+          "event": "From 2000, almost all new desalination plants, especially large ones, were seawater reverse osmosis plants. Several firms supply the membranes.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2077-0375/11/2/138",
+            "title": "Advanced Technologies for Stabilization and High Performance of Seawater RO Membrane Desalination Plants"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
+          "verdict": "miss",
+          "about": {
+            "title": "Megascale Desalination",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
+        }
+      ]
+    },
     "tech:evtol-aircraft-f1ec0a8c-0ccf-485a-b95d-b3e5d2f1cda5": {
       "level": 7,
       "explainer": "evtol-aircraft",
@@ -5777,6 +5808,8 @@
         "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers.",
         "An eVTOL aircraft spreads electric power among multiple small motors, an arrangement called distributed electric propulsion. Each motor drives a rotor or propeller. Together these produce the thrust that lifts the aircraft straight up and lowers it again for a vertical landing.",
         "The design is meant to carry passengers through the air over short distances in and around cities. Unlike a conventional airplane, it can rise and set down vertically."
       ],
@@ -5904,6 +5937,42 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
         }
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
+      },
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
