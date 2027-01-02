@@ -630,7 +630,173 @@
         "audience": "public"
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "ply-hotel-operators",
+        "kind": "delivers_with",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "cust-ultra-luxury",
+        "kind": "serves",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "res-shura-island",
+        "kind": "uses",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "res-solar-bess",
+        "kind": "uses",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "res-desalination",
+        "kind": "uses",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "ctx-visitor-cap",
+        "kind": "constrained_by",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "chn-rsi-airport",
+        "kind": "sells_through",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "chn-fly-red-sea",
+        "kind": "sells_through",
+        "from": "off-red-sea-resorts"
+      },
+      {
+        "to": "ply-hotel-operators",
+        "kind": "delivers_with",
+        "from": "off-amaala-wellness"
+      },
+      {
+        "to": "cust-ultra-luxury",
+        "kind": "serves",
+        "from": "off-amaala-wellness"
+      },
+      {
+        "to": "res-amaala-triple-bay",
+        "kind": "uses",
+        "from": "off-amaala-wellness"
+      },
+      {
+        "to": "res-solar-bess",
+        "kind": "uses",
+        "from": "off-amaala-wellness"
+      },
+      {
+        "to": "cust-superyacht-owners",
+        "kind": "serves",
+        "from": "off-marine-yachting"
+      },
+      {
+        "to": "chn-yacht-network",
+        "kind": "sells_through",
+        "from": "off-marine-yachting"
+      },
+      {
+        "to": "res-amaala-triple-bay",
+        "kind": "uses",
+        "from": "off-marine-yachting"
+      },
+      {
+        "to": "res-shura-island",
+        "kind": "uses",
+        "from": "off-marine-yachting"
+      },
+      {
+        "to": "ply-srsa",
+        "kind": "constrained_by",
+        "from": "off-marine-yachting"
+      },
+      {
+        "to": "ply-srsa",
+        "kind": "constrained_by",
+        "from": "chn-fly-red-sea"
+      },
+      {
+        "to": "cust-local-communities",
+        "kind": "serves",
+        "from": "chn-al-wajh-airport"
+      },
+      {
+        "to": "ply-utility-tech",
+        "kind": "delivers_with",
+        "from": "res-solar-bess"
+      },
+      {
+        "to": "res-solar-bess",
+        "kind": "uses",
+        "from": "cap-offgrid-energy"
+      },
+      {
+        "to": "res-desalination",
+        "kind": "uses",
+        "from": "cap-offgrid-energy"
+      },
+      {
+        "to": "ply-utility-tech",
+        "kind": "delivers_with",
+        "from": "cap-digital-twin"
+      },
+      {
+        "to": "res-shura-island",
+        "kind": "uses",
+        "from": "cap-digital-twin"
+      },
+      {
+        "to": "ply-pmbs-reserve",
+        "kind": "delivers_with",
+        "from": "cap-marine-conservation"
+      },
+      {
+        "to": "res-mangroves",
+        "kind": "uses",
+        "from": "cap-marine-conservation"
+      },
+      {
+        "to": "ply-srsa",
+        "kind": "constrained_by",
+        "from": "cap-marine-mobility"
+      },
+      {
+        "to": "pro-net-conservation",
+        "kind": "made_with",
+        "from": "cap-sustainability-reporting"
+      },
+      {
+        "to": "ply-pmbs-reserve",
+        "kind": "delivers_with",
+        "from": "pro-net-conservation"
+      },
+      {
+        "to": "off-red-sea-resorts",
+        "kind": "affects",
+        "from": "pro-destination-ops"
+      },
+      {
+        "to": "off-amaala-wellness",
+        "kind": "affects",
+        "from": "pro-destination-ops"
+      },
+      {
+        "to": "off-red-sea-resorts",
+        "kind": "funds",
+        "from": "ply-pif"
+      },
+      {
+        "to": "off-red-sea-resorts",
+        "kind": "affects",
+        "from": "ctx-vision-2030"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -2867,7 +3033,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:09:07.818Z",
+  "built_at": "2027-01-01T13:20:27.996Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3307,7 +3473,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:saudi-red-sea",
-    "checked_at": "2026-12-30T23:09:07.769Z",
+    "checked_at": "2027-01-01T13:20:27.947Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -3378,6 +3544,12 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
+        "entity_id": "keys_added_2026",
+        "message": "Measure 'Hotel keys added in 2026' (keys_added_2026) is stale (> 14 days since 2026-12-17)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
         "entity_id": "q1_eid_occupancy_pct",
         "message": "Measure 'Ultra-luxury resort occupancy, last 10 days of Ramadan' (q1_eid_occupancy_pct) is stale (> 14 days since 2026-04-30)."
       },
@@ -3386,6 +3558,12 @@
         "severity": "medium",
         "entity_id": "residential_sales_sar_b",
         "message": "Measure 'Cumulative residential portfolio sales' (residential_sales_sar_b) is stale (> 14 days since 2026-07-28)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "resorts_opened_2026",
+        "message": "Measure 'Resorts opened in 2026' (resorts_opened_2026) is stale (> 14 days since 2026-12-17)."
       },
       {
         "kind": "stale_measure",
@@ -3563,23 +3741,13 @@
           }
         },
         {
-          "level": 2,
-          "reached_on": "2010-07-27",
-          "event": "The Institute of Vegetables and Flowers filed a patent for a machine-vision method and system for real-time diagnosis of vegetable leaf diseases in fields and greenhouses.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/CN102334422A/en",
-            "title": "CN102334422A - Machine vision based real-time diagnosis method and system of vegetable leaf diseases"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2016-04-11",
-          "event": "Mohanty, Hughes and Salathé trained a deep CNN on 54,306 PlantVillage leaf images and classified 14 crops and 26 diseases at 99.35% on held-out data (lab-condition images).",
+          "reached_on": "1994-11",
+          "event": "Hetzroni, Miles and colleagues used video images of plants with neural network and statistical classifiers to determine plant condition; Hetzroni's Purdue dissertation on this work tested lettuce with iron, zinc and nitrogen deficiencies.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/1604.03169",
-            "title": "Using Deep Learning for Image-Based Plant Disease Detection"
+            "url": "https://pubmed.ncbi.nlm.nih.gov/11540182/",
+            "title": "Machine vision monitoring of plant health (Adv Space Res. 1994;14(11):203-12)"
           }
         },
         {
@@ -4280,12 +4448,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
+          "reached_on": "1971-07",
+          "event": "William McMurray of General Electric published a thyristor \"electronic transformer\" that turns a low-frequency voltage into a roughly 10,000 Hz wave, passes it through a small isolating transformer and rebuilds it at the output. The paper reports experimental data confirming the theory.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+            "url": "https://colab.ws/articles/10.1109%2FTIGA.1971.4181326",
+            "title": "The Thyristor Electronic Transformer: a Power Converter Using a High-Frequency Link"
           }
         },
         {
@@ -4610,134 +4778,6 @@
             "url": "https://econpapers.repec.org/RePEc:eee:appene:v:115:y:2014:i:c:p:37-46",
             "title": "Use of model predictive control for experimental microgrid optimization"
           }
-        }
-      ]
-    },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
         }
       ]
     },
@@ -5244,63 +5284,13 @@
           }
         },
         {
-          "level": 3,
-          "reached_on": "2007-10",
-          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010-05",
-          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
-            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-12-27",
-          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
-          "confidence": "high",
-          "source": {
-            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
-            "title": "虚拟同步机示范工程投运"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12-27",
-          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.escn.com.cn/news/show-486704.html",
-            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
-            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2022-07-27",
-          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
+          "reached_on": "2001",
+          "event": "SMA launched the Sunny Island, a battery inverter that lets users build their own grid where connecting to the main network is too expensive.",
           "confidence": "medium",
           "source": {
-            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
-            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
+            "url": "https://www.sma-sunny.com/en/sma-has-turned-30/",
+            "title": "SMA has turned 30"
           }
         }
       ],
@@ -5543,6 +5533,86 @@
         }
       ]
     },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
+    },
+    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
+      "level": 9,
+      "description": [
+        "It is fully proven, and it is the standard choice: 70% of global installed desalination capacity.",
+        "No record yet: Dependencies.",
+        "A plant draws in seawater and filters out solids and organisms. High-pressure pumps drive it through many membrane modules, against the natural direction of osmosis. Fresh water passes through and is treated before supply, while salt stays behind in concentrated brine. Energy recovery devices transfer pressure from the brine back into the process for reuse.",
+        "These plants supply drinking water from the sea using less energy than methods that evaporate it. The limit comes from separation itself: pumping against osmosis takes a large, continuous energy supply, and the rejected salt leaves as brine that can harm marine life."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1953",
+          "event": "C. E. Reid of the University of Florida first proposed the concept of reverse osmosis for seawater desalination.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.inozner.com/news/the-development-journey-of-reverse-osmosis/",
+            "title": "The Development Journey of Reverse Osmosis"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1955",
+          "event": "Researchers at UCLA and the University of Florida desalinated seawater with membranes in the mid-1950s. The water flux was too low for commercial use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
+            "title": "Reverse osmosis"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1969-04",
+          "event": "A UCLA-built reverse osmosis plant went on line in La Jolla and turned seawater of 35,000 ppm salt into water at drinking level in one pass.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://samueli.ucla.edu/1965-1974/",
+            "title": "1965-1974"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1974",
+          "event": "The first seawater reverse osmosis desalination plant came into operation, in Bermuda.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://timelines.issarice.com/wiki/Timeline_of_water_desalination",
+            "title": "Timeline of water desalination"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2000",
+          "event": "From 2000, almost all new desalination plants, especially large ones, were seawater reverse osmosis plants. Several firms supply the membranes.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2077-0375/11/2/138",
+            "title": "Advanced Technologies for Stabilization and High Performance of Seawater RO Membrane Desalination Plants"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2015,
+          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
+          "verdict": "miss",
+          "about": {
+            "title": "Megascale Desalination",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
+        }
+      ]
+    },
     "tech:mangrove-restoration-blue-carbon-technology-7668a487-78f8-48cc-9dc8-3616be46c043": {
       "level": 8,
       "explainer": "mangrove-restoration-blue-carbon-technology",
@@ -5551,8 +5621,8 @@
         "caption": "Restoring mangroves also protects the coast, and satellite, drone and ground data verify the carbon for credits."
       },
       "description": [
-        "It works in real use, but commercial use is at an early stage.",
-        "No record yet: Cost, Fiction, Dependencies.",
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Mangrove restoration repairs the conditions these tidal forests need, above all the rhythm of flooding, so seedlings settle naturally or survive after planting. Projects then estimate the carbon gained in trees and soil against a baseline. Satellite, drone and ground data help verify the gain, which is sold as carbon credits.",
         "The work aims to store carbon and protect coasts. Its limit is water: where a site stays too wet, no mangrove can grow there, whether planted or natural."
       ],
@@ -5727,79 +5797,6 @@
         }
       ]
     },
-    "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
-      "level": 9,
-      "description": [
-        "It is fully proven, and it is the standard choice: 70% of global installed desalination capacity.",
-        "No record yet: Dependencies.",
-        "A plant draws in seawater and filters out solids and organisms. High-pressure pumps drive it through many membrane modules, against the natural direction of osmosis. Fresh water passes through and is treated before supply, while salt stays behind in concentrated brine. Energy recovery devices transfer pressure from the brine back into the process for reuse.",
-        "These plants supply drinking water from the sea using less energy than methods that evaporate it. The limit comes from separation itself: pumping against osmosis takes a large, continuous energy supply, and the rejected salt leaves as brine that can harm marine life."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1953",
-          "event": "C. E. Reid of the University of Florida first proposed the concept of reverse osmosis for seawater desalination.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.inozner.com/news/the-development-journey-of-reverse-osmosis/",
-            "title": "The Development Journey of Reverse Osmosis"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1955",
-          "event": "Researchers at UCLA and the University of Florida desalinated seawater with membranes in the mid-1950s. The water flux was too low for commercial use.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Reverse_osmosis",
-            "title": "Reverse osmosis"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1969-04",
-          "event": "A UCLA-built reverse osmosis plant went on line in La Jolla and turned seawater of 35,000 ppm salt into water at drinking level in one pass.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://samueli.ucla.edu/1965-1974/",
-            "title": "1965-1974"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1974",
-          "event": "The first seawater reverse osmosis desalination plant came into operation, in Bermuda.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://timelines.issarice.com/wiki/Timeline_of_water_desalination",
-            "title": "Timeline of water desalination"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2000",
-          "event": "From 2000, almost all new desalination plants, especially large ones, were seawater reverse osmosis plants. Several firms supply the membranes.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2077-0375/11/2/138",
-            "title": "Advanced Technologies for Stabilization and High Performance of Seawater RO Membrane Desalination Plants"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2015,
-          "statement": "By 2016, when additional plants will be running, some 50 percent of the country’s water is expected to come from desalination.",
-          "verdict": "miss",
-          "about": {
-            "title": "Megascale Desalination",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2015-006"
-        }
-      ]
-    },
     "tech:evtol-aircraft-f1ec0a8c-0ccf-485a-b95d-b3e5d2f1cda5": {
       "level": 7,
       "explainer": "evtol-aircraft",
@@ -5940,38 +5937,30 @@
     }
   },
   "compare_finding": {
-    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "text": "Petra receives 49% fewer visitors than in 2019, Kyoto 17% more.",
     "line": "Visitors",
-    "since": 2023,
+    "since": 2019,
     "share": false,
     "maps": {
       "jordan-petra": {
-        "from": 1.155,
+        "from": 1.135,
         "to": 0.58255
       },
       "italy-venice": {
-        "from": 5.664611,
+        "from": 5.523283,
         "to": 5.858664999999999
       },
       "spain-barcelona": {
-        "from": 15.6,
+        "from": 16.1,
         "to": 16
       },
       "japan-kyoto": {
-        "from": 50.28,
+        "from": 53.52,
         "to": 62.79
       },
       "peru-machu-picchu": {
-        "from": 0.956,
+        "from": 1.585262,
         "to": 1.5423499999999999
-      },
-      "cambodia-angkor": {
-        "from": 0.7980689999999999,
-        "to": 0.955131
-      },
-      "ecuador-galapagos": {
-        "from": 0.32947499999999996,
-        "to": 0.290404
       }
     }
   }
